@@ -1,0 +1,17 @@
+# macOS und Windows
+.DS_Store
+Thumbs.db
+
+# Python
+__pycache__/
+*.pyc
+.venv/
+venv/
+
+# Editoren
+.idea/
+
+# Arduino und Build Ausgaben
+build/
+*.hex
+*.elf
