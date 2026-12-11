@@ -7,9 +7,9 @@ Thema 2: Surgical Training Simulator.
 
 | Name | Paket | Kontakt |
 |---|---|---|
-| Samy | offen | |
-| Person 2 | offen | |
-| Person 3 | offen | |
+| Samy | 3 | |
+| Saif | 2 | |
+| Mariam | 1 | |
 
 Pakete: 1 Medizin und Lernen, 2 Bewertung und Algorithmen, 3 Hardware und Technik. Anforderungen, Validierung, Tests und Grenzen bearbeiten alle gemeinsam.
 
@@ -44,7 +44,7 @@ Während der Übung zeichnet die Software die Bewegung des Instruments auf. Dana
 
 | Was | Wie |
 |---|---|
-| Kommunikation | offen (zum Beispiel WhatsApp Gruppe) |
+| Kommunikation | Whatsapp Gruppe/Zoom Meetings |
 | Treffen | offen |
 | Aufgabenverteilung | Rechercheplan als Claude Doc: https://claude.ai/artifact/CwhmvhvyMeyNyBjdLCq2QK |
 | Versionierung | dieses git Repository, jede Sitzung endet mit einem Commit |
