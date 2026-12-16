@@ -5,6 +5,10 @@
 | Datum | Idee | Warum verworfen | Wer |
 |---|---|---|---|
 | 03.12.2026 | Steuerung nur mit Maus und Tastatur | Realitätsfern: kein Drehpunkt am Trokar, keine spiegelverkehrte Bewegung. Die Maus bleibt nur als Vergleich und Plan B. | Samy |
+| 15.12.2026 | Variante A: IMU am Trokar für die Kippwinkel | Driftet und braucht Sensorfusion (Q15, Q17); Potentiometer im Kardangelenk messen absolut (Q08) | Team |
+| 15.12.2026 | Unity oder Godot als Engine | Stark auf ihren Editor ausgerichtet, für Claude Code schwer umzusetzen; Godot braucht für die serielle Schnittstelle ein Zusatzplugin | Team |
+| 16.12.2026 | Bewegungsmetriken mit eigenen Gewichten im Score | Gewichte wären ohne Validierung nicht begründbar; Weglänge, Glätte und DTW erscheinen getrennt als Bewegungsprofil | Team |
+| 16.12.2026 | Zweiter Controller für beidhändiges Training | Budget unter 50 € und Fokus auf den Fulcrum Effekt; als Grenze in der Produktbeschreibung dokumentiert | Team |
 
 ## Zurückgestellt
 
