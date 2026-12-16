@@ -63,3 +63,4 @@ Während der Übung zeichnet die Software die Bewegung des Instruments auf. Dana
 | Tool | Modell | Wofür | Wer |
 |---|---|---|---|
 | Claude (claude.ai) | Claude Opus 5.5 | Aufgabenanalyse, Zeitplan, Rechercheplan, Projektidee, Repository Struktur | Samy |
+| Claude (claude.ai) | Claude Opus 5.5 | Paket 2 (Metriken, Ghost, Feedback), Quellensuche, offene Punkte, Score Regel, Skizzen | Saif |
