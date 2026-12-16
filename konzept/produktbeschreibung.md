@@ -125,7 +125,7 @@ Gesamt: ca. 30 bis 50 €. Druck und Holz aus der Uni drücken die Kosten nach u
 
 1. Der Nano liest beide Potis 100 mal pro Sekunde. 100 Hz nutzen auch TrEndo und Heiliger (Q13, Q15).
 2. Der VL53L1X liefert höchstens 50 Hz (Q18). Seinen letzten Wert schickt die Firmware mit einer Markierung „neu“ oder „alt“ mit.
-3. Jede Zeile geht als Text über USB: `t_ms,adc_lr,adc_vz,tiefe_mm,taster`.
+3. Jede Zeile geht als Text über USB: `nr,t_ms,adc_lr,adc_vz,tiefe_mm,tiefe_neu,taster`. An der laufenden Nummer `nr` erkennt die Software fehlende Zeilen (A22), `tiefe_neu` ist 1 für einen neuen und 0 für einen alten Tiefenwert.
 4. Die Firmware filtert nicht. Rohdaten bleiben erhalten, gefiltert wird erst in der Auswertung.
 
 Grund für Punkt 4: LAPKaans speichert nur Punkte, die mindestens 3,1 mm auseinanderliegen (Q14). Das würde genau das feine Zittern löschen, das die Glättemaße messen sollen.
@@ -150,7 +150,7 @@ Fällt der Tiefensensor aus, rechnet die Software mit festem d weiter. Das Spiel
 
 ### 6.7 Kalibrierung
 
-Vor jeder Sitzung, Dauer etwa 30 Sekunden:
+Vor jeder Sitzung, Dauer höchstens 2 Minuten (A12):
 
 1. Stab senkrecht: Nullpunkt beider Winkel.
 2. Stab in der Lehre bei +30° und −30°: Umrechnung von Wandlerwerten in Grad, getrennt für jede Achse.
@@ -194,8 +194,8 @@ Die Maus bewegt die Spitze direkt, ohne Spiegelung. Optional lässt sich die Spi
 **Spielelemente:**
 
 * **Instrumentenspitze:** ein Punkt mit kurzem Schaftstrich.
-* **Tiefenring (Soll):** ein Ring um die Spitze zeigt den Abstand zum „Boden“. Je kleiner der Ring, desto näher ist die Spitze am Boden. Ein Ziel zählt nur, wenn die Spitze den Boden berührt.
-* **Ziele:** grüne Kreise; ihre Größe hängt vom Level ab.
+* **Tiefenring (Soll):** ein Ring um die Spitze zeigt den Abstand zum „Boden“. Je kleiner der Ring, desto näher ist die Spitze am Boden. Mit Tiefensensor zählt ein Ziel nur, wenn die Spitze dabei höchstens 10 mm über dem Boden ist (A18).
+* **Ziele:** grüne Kreise; ihre Größe hängt vom Level ab. Ein Ziel zählt, wenn die Spitze 0,5 s ohne Unterbrechung im Kreis bleibt (A18).
 * **Kritische Strukturen:** rote Bänder (Gefäße) und gelbe Linien (Nerven) als Sperrzonen. Berührt die Spitze eine Sperrzone, zählt das als Kollision: Die Zone blinkt kurz und es gibt 5 Punkte Abzug.
 * **Ghost:** halbtransparente Spitze, die den Expertenlauf zeitgleich nachfährt.
 
@@ -217,9 +217,9 @@ Ohne Taster gilt ein Objekt als gegriffen, wenn die Spitze 0,5 s darauf verweilt
 
 ### 8.1 Aufzeichnung
 
-Pro Lauf entsteht eine CSV Datei, zum Beispiel `P07_L3_V02.csv`.
+Pro Lauf entsteht eine CSV Datei, zum Beispiel `P07_L3_V02_controller.csv`. Das Eingabegerät steht im Namen, damit sich Läufe mit Maus und Controller nicht überschreiben.
 
-Spalten: Zeit in ms, beide Winkel in Grad, Tiefe in mm, Spitze x, y, z in mm, Taster, aktives Ziel, Kollision (0 oder 1).
+Spalten: laufende Nummer, Zeit in ms, beide Rohwerte, beide Winkel in Grad, Tiefe in mm mit Markierung neu oder alt, Spitze x, y, z in mm, Taster, aktives Ziel, Kollision (0 oder 1). Im Kopf der Datei stehen unter anderem die Kalibrierwerte, damit jeder Lauf nachgerechnet werden kann (A24).
 
 Dazu kommt eine Zusammenfassung pro Lauf: Level, Versuch, Eingabegerät, alle Metriken und der Score.
 
@@ -333,7 +333,7 @@ Testkonzept: Anfänger gegen Geübte, Maus gegen Controller, SUS Fragebogen zur 
 | Box, Stab, Griff | realistisch | Werkstatt und Drucker vorhanden |
 | Kardangelenk mit Lagern und Potis | mühsam | Spiel, Ausrichtung und Endanschläge müssen stimmen; Unterstützung aus dem Maschinenbau einplanen |
 | Potis auslesen, Firmware, USB Übertragung | realistisch | zwei Analogeingänge, kein Sensorfusionsfilter nötig |
-| Tiefenmessung mit VL53L1X | mühsam | laut Datenblatt bis ±20 mm Messfehler im Dunkeln (in der geschlossenen Box) und ±25 mm bei Umgebungslicht, erst ab 4 cm, höchstens 50 Hz (Q18); Sichtfeld 15° bis 27° verlangt eine ausreichend große Scheibe; LAPKaans zeigt, dass es grundsätzlich geht (Q14) |
+| Tiefenmessung mit VL53L1X | mühsam | laut Datenblatt bis ±25 mm Messfehler bei Umgebungslicht (die Scheibe sitzt oben am Stab, also außerhalb der Box) und ±20 mm im Dunkeln, erst ab 4 cm, höchstens 50 Hz (Q18); Sichtfeld 15° bis 27° verlangt eine ausreichend große Scheibe; LAPKaans zeigt, dass es grundsätzlich geht (Q14) |
 | Kalibrierung mit Winkellehre | realistisch | einfaches Druckteil |
 | Spiel mit 5 Leveln in Pygame | realistisch | 2D, reiner Code, gut durch Claude Code umsetzbar |
 | CSV, Replay, Fehlerkarte | realistisch | Standardaufgaben |
