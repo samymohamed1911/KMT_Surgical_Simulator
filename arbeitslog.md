@@ -18,6 +18,7 @@ Jede Sitzung bekommt eine Zeile, die neueste steht unten. Arbeit mit einer KI ve
 | 16.12.2026 | Saif mit Claude | Paket 2: zwei Quellen ergänzt, Derossis 1998 für Grenzzeit und Strafwerte des Scores (O5) und Winter 2009 für Butterworth Tiefpass und Grenzfrequenz | Q22 und Q23 in `quellen/quellen.md`, wieder entfernt (siehe nächste Zeile) |
 | 16.12.2026 | Saif mit Claude | Offener Punkt O3 teilweise: Fitts 1954 (Q22) und SUS nach Brooke 1996 (Q23) als Quellen ergänzt. Sie ersetzen die kurz zuvor eingetragenen Q22 (Derossis 1998) und Q23 (Winter 2009). Fitts und Posner 1967 und die Datenblätter ATmega328P und Poti waren kurz als Q23 bis Q26 eingetragen und wurden wieder entfernt, sie bleiben in O3 offen | Q22 und Q23 in `quellen/quellen.md` |
 | 16.12.2026 | Saif mit Claude | Offene Punkte bearbeitet: Vorschlag für Grenzzeit und Strafwerte (O5), Teileliste (O7), Quellenverweise Q22 (Fitts, Level 2) und Q23 (SUS) in der Produktbeschreibung nachgetragen. Auf Saifs Entscheidung O3 abgeschlossen: Fitts und Posner 1967 (Q24), Datenblätter ATmega328P (Q25) und Poti (Q26) wieder ergänzt; Entwurf der Level Begründung (O4) | `konzept/produktbeschreibung.md`, `konzept/teileliste.md`, `quellen/quellen.md` |
+| 16.12.2026 | Saif mit Claude | O5 Abzüge als Punkte formuliert; O9 verworfen: Expertendaten aus der Uniklinik gestrichen, Referenz durch geübtes Teammitglied | `konzept/produktbeschreibung.md`, `verworfen/verworfen.md` |
 
 ## Entscheidungen
 
@@ -35,6 +36,7 @@ Jede Sitzung bekommt eine Zeile, die neueste steht unten. Arbeit mit einer KI ve
 | 16.12.2026 | 5 Level: Orientierung, Präzision, Sperrzonen, Gefäß folgen, Transfer | steigende Schwierigkeit, Level 5 angelehnt an den Peg Transfer (Q11) | Team | beschlossen, Begründung mit Fitts und Posner durch Paket 1, Quellen fehlen noch |
 | 16.12.2026 | A4 Tiefengenauigkeit von Muss auf Soll, Zielwert nach eigener Messung am Prototyp | keine Quelle deckt 2 mm; Datenblatt nennt bis ±20 mm (Q18); die 0,94 mm aus Q14 gelten nicht für die Tiefe | Team | beschlossen |
 | 16.12.2026 | Nur ein Instrument, als Grenze dokumentiert | Fokus auf den Fulcrum Effekt, Budget unter 50 €; FLS Übungen sind beidhändig (Q11) | Team | beschlossen |
+| 16.12.2026 | Keine Expertendaten aus der Uniklinik; Referenz für Ghost und Score liefert ein Teammitglied nach Training bis zum Plateau, gekennzeichnet als „geübter Nutzer“ | Ethik, Einwilligung und Kliniktermine sind im Projektzeitraum kaum zu schaffen; Grenze in der Produktbeschreibung dokumentiert | Saif | vom Team zu bestätigen |
 
 ## Offene Punkte
 
@@ -50,7 +52,7 @@ Erledigte Punkte bleiben stehen und bekommen das Datum in „Erledigt am“.
 | O6 | 16.12.2026 | Zielwert für A4 nach der ersten Messung am Prototyp festlegen | Paket 3 | offen | |
 | O7 | 15.12.2026 | Teileliste erstellen und bestellen | Paket 3 | Teileliste erstellt (`konzept/teileliste.md`), Bestellung offen | |
 | O8 | 15.12.2026 | Kardangelenk in CAD entwerfen, mit den Kontakten aus dem Maschinenbau | Paket 3 | offen | |
-| O9 | 15.12.2026 | Expertendaten: Kontakt zur Uniklinik herstellen, Ethik und Einwilligung mit Knüppel klären | alle | offen | |
+| O9 | 15.12.2026 | Expertendaten: Kontakt zur Uniklinik herstellen, Ethik und Einwilligung mit Knüppel klären | alle | entfällt: Idee verworfen, Referenz liefert ein geübtes Teammitglied (siehe Entscheidungen) | 16.12.2026 |
 | O10 | 16.12.2026 | Status der Entscheidungen vom 03.12.2026 bestätigen | Team | offen | |
 
 ## Umnummerierung der Quellen am 14.12.2026
