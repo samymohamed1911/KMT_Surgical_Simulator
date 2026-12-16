@@ -53,15 +53,14 @@ Erledigte Punkte bleiben stehen und bekommen das Datum in „Erledigt am“.
 | Nr | Seit | Offener Punkt | Wer | Status | Erledigt am |
 |---|---|---|---|---|---|
 | O1 | 16.12.2026 | KI Chat vom 14. bis 16.12.2026 als PDF in `ki_chats/` ablegen | Samy | erledigt | 16.12.2026 |
-| O2 | 14.12.2026 | PDFs zu Q01, Q02 und Q21 beschaffen | Paket 1 | teilweise: Q01 und Q02 abgelegt, Q21 offen | |
-| O3 | 15.12.2026 | Quellen ergänzen: Fitts, Fitts und Posner, SUS Fragebogen, Datenblätter ATmega328P und Poti | alle | erledigt: Q22 bis Q26, Poti Datenblatt stellvertretend bis das gekaufte Poti feststeht | 16.12.2026 |
-| O4 | 16.12.2026 | Level mit Fitts und Posner begründen | Paket 1 | erledigt: Begründung in Produktbeschreibung 7.4 geprüft und überarbeitet(Q01, Q02, Q11); Q22 und Q24 noch nicht im Volltext geprüft | 16.12.2026 |
-| O5 | 16.12.2026 | Grenzzeit und Strafwerte für den Score festlegen | Paket 2 | von Saif festgelegt (Produktbeschreibung 8.3): Grenzzeit 3 × Expertenzeit, 1 Punkt je Sekunde darunter, −5 Punkte je Kollision, −2 Punkte je Sekunde in der Sperrzone, Stopp bei der Grenzzeit, Anzeige als Punkte und als Score (Experte = 100); Bestätigung im Team steht aus | |
-| O6 | 16.12.2026 | Zielwert für A4 nach der ersten Messung am Prototyp festlegen | Paket 3 | offen | |
-| O7 | 15.12.2026 | Teileliste erstellen und bestellen | Paket 3 | Teileliste erstellt (`konzept/teileliste.md`), Bestellung offen | |
-| O8 | 15.12.2026 | Kardangelenk in CAD entwerfen, mit den Kontakten aus dem Maschinenbau | Paket 3 | offen | |
-| O9 | 15.12.2026 | Expertendaten: Kontakt zur Uniklinik herstellen, Ethik und Einwilligung mit Knüppel klären | alle | entfällt: Idee verworfen, Referenz liefert ein geübtes Teammitglied (siehe Entscheidungen) | 16.12.2026 |
-| O10 | 16.12.2026 | Status der Entscheidungen vom 03.12.2026 bestätigen | Team | offen | |
+| O2 | 15.12.2026 | Quellen ergänzen: Fitts, Fitts und Posner, SUS Fragebogen, Datenblätter ATmega328P und Poti | alle | erledigt: Q22 bis Q26, Poti Datenblatt stellvertretend bis das gekaufte Poti feststeht | 16.12.2026 |
+| O3 | 16.12.2026 | Level mit Fitts und Posner begründen | Paket 1 | erledigt: Begründung in Produktbeschreibung 7.4 geprüft und überarbeitet(Q01, Q02, Q11); Q22 und Q24 noch nicht im Volltext geprüft | 16.12.2026 |
+| O4 | 16.12.2026 | Grenzzeit und Strafwerte für den Score festlegen | Paket 2 | von Saif festgelegt (Produktbeschreibung 8.3): Grenzzeit 3 × Expertenzeit, 1 Punkt je Sekunde darunter, −5 Punkte je Kollision, −2 Punkte je Sekunde in der Sperrzone, Stopp bei der Grenzzeit, Anzeige als Punkte und als Score (Experte = 100); Bestätigt vom Team | 16.12.2026 |
+| O5 | 16.12.2026 | Zielwert für A4 nach der ersten Messung am Prototyp festlegen | Paket 3 | offen | |
+| O6 | 15.12.2026 | Teileliste erstellen und bestellen | Paket 3 | Teileliste erstellt (`konzept/teileliste.md`), Bestellung offen | |
+| O7 | 15.12.2026 | Kardangelenk in CAD entwerfen, mit den Kontakten aus dem Maschinenbau | Paket 3 | offen | |
+| O8 | 15.12.2026 | Expertendaten: Kontakt zur Uniklinik herstellen, Ethik und Einwilligung mit Knüppel klären | alle | entfällt: Idee verworfen, Referenz liefert ein geübtes Teammitglied (siehe Entscheidungen) | 16.12.2026 |
+| O9 | 16.12.2026 | Status der Entscheidungen vom 03.12.2026 bestätigen | Team | erledigt | 14.12.2026 |
 
 ## Umnummerierung der Quellen am 14.12.2026
 
