@@ -1,6 +1,6 @@
 # Paket 1: Medizin und Lernen
 
-Verantwortlich: Mariam · Stand: 16.12.2026 (Quellennummern nach Umnummerierung vom 14.12.2026)
+Verantwortlich: Mariam · Stand: 16.12.2026 (Quellennummern nach Umnummerierung vom 14.12.2026; nach Review korrigiert)
 Ziel: Anwendungskontext (Folie 16) + medizinische Begründung für Übung und Controller
 
 Legende: **[Qxx]** = Quelle in quellen.md (Volltext gelesen) · **[prüfen]** = Quelle fehlt noch · **[Annahme]** = eigene Festlegung
@@ -11,7 +11,7 @@ Legende: **[Qxx]** = Quelle in quellen.md (Volltext gelesen) · **[prüfen]** = 
 
 - Minimalinvasive Chirurgie: Instrumente und Kamera über Trokare (Zugänge in der Bauchwand), Bild auf einem Monitor [Q01, Q11]
 - Typische Eingriffe: Gallenblase (Cholezystektomie), Leistenhernie, Fundoplicatio, gynäkologische OPs [Q02, Q11]
-- Laparoskopie ersetzt bei der Gallenblasen-OP heute fast die offene OP [Q01]
+- Bei der Gallenblasen-OP hatte die Laparoskopie die offene OP schon 1998 fast ersetzt [Q01]
 - Freiheitsgrade: Trokare sind fest in der Bauchwand → weniger Freiheitsgrade als bei offener OP [Q11]
   - 2× Schwenken, Drehen, Einschieben (+ Greifen) [prüfen: genaue Zählung]
 
@@ -61,7 +61,7 @@ Legende: **[Qxx]** = Quelle in quellen.md (Volltext gelesen) · **[prüfen]** = 
 
 **Wichtig für unser Design:**
 - Wer im Training schlechter ist, kann im Test besser sein → Trainings-Score nicht mit Lernerfolg verwechseln
-- Training muss unter laparoskopischen Bedingungen stattfinden (mit Fulcrum), nicht mit direkter Sicht
+- Training muss mit Monitorbild stattfinden, nicht mit direkter Sicht [Q02]
 
 ## 3. Lerntheorie
 
@@ -75,8 +75,8 @@ Legende: **[Qxx]** = Quelle in quellen.md (Volltext gelesen) · **[prüfen]** = 
 **Feedback:**
 - Feedback gehört zu jedem Lernsystem, deshalb hat jede FLS-Übung Metriken [Q10]
 - Formativ (Rückmeldung zum Lernen) vs. summativ (Abschlussbewertung) [Q11]
-- Feedback muss **verständlich** sein: „Knoten ist gerutscht“ hilft, „Winkel-Weglänge zu lang“ nicht [Q11]
-- Training bis zu einem **Zielniveau** (Kriterium), nicht für eine feste Zeit [Q11]
+- Feedback muss **verständlich** sein: „Knoten ist gerutscht“ hilft, „Winkel-Weglänge zu lang“ nicht [Q11, Diskussionsbeitrag]
+- Training bis zu einem **Zielniveau** (Kriterium), nicht für eine feste Zeit [Q11, Diskussionsbeitrag]
 - Guidance-Hypothese: zu viel Feedback während der Übung macht abhängig [Q21]; Knowledge of Results / Knowledge of Performance [prüfen]
 
 ## 4. Etablierte Übungen: FLS
@@ -84,7 +84,7 @@ Legende: **[Qxx]** = Quelle in quellen.md (Volltext gelesen) · **[prüfen]** = 
 - FLS: Ende der 1990er von SAGES entwickelt [Q10]
 - 4 Prinzipien [Q10]: Wissen + Handfertigkeit · nur was speziell für Laparoskopie ist · keine bestimmte OP oder Körperregion · Lernen **und** Bewertung
 - Manueller Teil = MISTELS (McGill) [Q10, Q11]
-- Ursprünglich 7 Übungen, 2 gestrichen (Clip, Netz), weil sie nichts Zusätzliches unterschieden [Q10, Q11]
+- Ursprünglich 7 Übungen, 2 gestrichen (Clip, Netz), weil sie nichts Zusätzliches unterschieden und Verbrauchsmaterial kosteten [Q10, Q11]
 - Physischer Simulator statt VR gewählt: günstig, tragbar, reproduzierbar, echte Instrumente [Q10, Q11]
 
 | Übung | Was gemacht wird | Trainierte Fähigkeit | Quelle |
@@ -97,19 +97,20 @@ Legende: **[Qxx]** = Quelle in quellen.md (Volltext gelesen) · **[prüfen]** = 
 
 **Bewertung [Q11]:**
 - Pro Übung: Zeitlimit − benötigte Zeit − Fehlerabzüge (z. B. Ring außerhalb des Sichtfelds fallen gelassen)
-- Normiert auf Zielwert sehr guter Chefärzt*innen/Fellows → 100 = sehr gut
+- Normiert auf den Zielwert sehr guter Chief Residents (Assistenzärzt*innen im letzten Weiterbildungsjahr) und Fellows → 100 = sehr gut
 
 **Belege, dass es funktioniert [Q11]:**
-- Peg-Transfer-Score steigt mit Erfahrung: Anfänger 42, Mittel 65, Erfahrene 76 (n = 215)
-- Gesamtscore korreliert mit OP-Leistung (r = 0,81 → ca. 66 % erklärt)
-- Zuverlässig: Interrater 0,998, Test-Retest 0,892
+- Peg-Transfer-Score steigt mit Erfahrung: Assistenzärzt*innen im 1.–2. Jahr 42, im 3.–4. Jahr 65, Erfahrene 76 (n = 215)
+- Gesamtscore korreliert mit OP-Leistung (r = 0,81 bei n = 19 → ca. 66 % erklärt)
+- Zuverlässig: Interrater 0,998, Test-Retest 0,892 (n = 12)
 
-## 5. Welche Übung simulieren wir? (Vorschlag)
+## 5. Welche Übung simulieren wir? (Teamentscheidung 16.12.2026)
 
-**Peg Transfer** [Annahme, im Team entscheiden]
+**Peg Transfer** [im Team beschlossen am 16.12.2026: Level 5 angelehnt an Peg Transfer]
 - Trainiert genau die Grundprobleme: Tiefe, Auge-Hand-Koordination, Instrumentenkontrolle, **Arbeiten mit dem Fulcrum-Effekt** [Q11]
 - **Überträgt sich:** 20 Studierende randomisiert, 4 Wochen Peg Transfer → intrakorporales Knoten 12 → 51 Punkte, Kontrolle 1 → 7; Peg-Transfer-Übung war der einzige signifikante Faktor [Q11]
-- Virtuell umsetzbar ohne verformbares Gewebe (Nähte sind in VR schwer realistisch) [Q11]
+- Einschränkung: Beim extrakorporalen Knoten gab es keinen Vorteil gegenüber der Kontrollgruppe [Q11]
+- Virtuell umsetzbar ohne verformbares Gewebe [Annahme]; Nähte sind in VR schwer realistisch darzustellen [Q11]
 
 ## 6. Trainingsmodus mit wechselndem Bild
 
@@ -121,32 +122,32 @@ Legende: **[Qxx]** = Quelle in quellen.md (Volltext gelesen) · **[prüfen]** = 
 
 - **Wer:** Medizinstudierende und Assistenzärzt*innen am Anfang [Annahme]; laut Q11 brauchen auch erfahrene Chirurg*innen, die neu umsteigen, diese Fähigkeiten
 - **Warum außerhalb des OPs:** weniger Arbeitszeit für Assistenzärzt*innen, teure OP-Zeit, ethisch problematisch, an Patienten zu üben [Q11]
-- **Wo:** Skills Lab oder zu Hause; schon MISTELS-Boxen wurden zum Üben mit nach Hause gegeben [Q11]
+- **Wo:** Skills Lab oder zu Hause; an der McGill University konnten Assistenzärzt*innen günstige Spiegel-Boxtrainer mit denselben Übungen ausleihen [Q11, Diskussionsbeitrag]
 - **Vorkenntnisse:** Medizinwissen ja, laparoskopische Handfertigkeit nein [Annahme]
 
 ## 8. Was daraus für die Anforderungen folgt
 
 | Folgerung | Quelle |
 |---|---|
-| Controller muss einen echten Drehpunkt (Trokar) haben → Fulcrum-Effekt | [Q01, Q02] |
-| Maus hat keinen Drehpunkt → nur Vergleich/Plan B | [Q01] |
-| Training nicht mit „direkter Sicht“, sonst lernt man nichts Laparoskopisches | [Q02] |
+| Controller muss einen echten Drehpunkt (Trokar) haben → Fulcrum-Effekt | [Annahme, nach Q01, Q02] |
+| Maus hat keinen Drehpunkt → nur Vergleich/Plan B | [Annahme, nach Q01, Q02] |
+| Training nicht mit „direkter Sicht“, sonst lernt man kaum Laparoskopisches | [Q02] |
 | Modus „zufällig gespiegelt“ + Abschlusstest im Normalmodus | [Q02] |
-| Übung: Peg Transfer mit 6 Ringen, hin und zurück, Übergabe zwischen den Händen | [Q11] |
+| Übung angelehnt an Peg Transfer; die Übergabe zwischen den Händen entfällt, da nur ein Instrument (Teamentscheidung 16.12.2026) | [Q11] |
 | Score: Zeit + Fehlerabzüge, normiert auf Expertenwert | [Q11] |
-| Feedback verständlich formulieren, nicht nur Rohwerte | [Q11] |
-| Trainieren bis Zielniveau statt fester Zeit | [Q11] |
-| Gefahr: Nutzer finden „Abkürzungen“ wie bei einem Videospiel, die gute Scores, aber schlechte Gewohnheiten bringen → Score so gestalten, dass Tricks nicht belohnt werden | [Q11] |
+| Feedback verständlich formulieren, nicht nur Rohwerte | [Q11, Diskussionsbeitrag] |
+| Trainieren bis Zielniveau statt fester Zeit | [Q11, Diskussionsbeitrag] |
+| Gefahr: Nutzer finden „Abkürzungen“ wie bei einem Videospiel, die gute Scores, aber schlechte Gewohnheiten bringen → Score so gestalten, dass Tricks nicht belohnt werden | [Q11, Diskussionsbeitrag] |
 
 ## 9. Grenzen (aus den Quellen)
 
 - Keine Haptik, keine Kraftrückmeldung (VR-Systeme haben oft keine) [Q11]
-- Nur Grundfähigkeiten; OP-Leistung hängt auch von Anatomie, Patient, Urteilsvermögen ab (ca. 1/3 nicht durch Simulator erklärt) [Q11]
+- Nur Grundfähigkeiten; OP-Leistung hängt auch von Anatomie, Patient, Urteilsvermögen ab (ca. 1/3 nicht durch Simulator erklärt) [Q11, Diskussionsbeitrag]
 - Die Studien Q01/Q02 nutzten nur eine einfache Schneideaufgabe mit Laien
+- Nur ein Instrument: Ohne Übergabe zwischen den Händen wird die beidhändige Koordination nicht trainiert, obwohl sie ein Kernziel des Peg Transfer ist [Q11]
 
 ## 10. Offene Fragen
 
 - Quelle für Knowledge of Results / Knowledge of Performance noch ergänzen
 - Genaue Zählung der Freiheitsgrade mit Quelle belegen
-- Peg Transfer im Team bestätigen
 - Zielgruppe mit Betreuer abklären
