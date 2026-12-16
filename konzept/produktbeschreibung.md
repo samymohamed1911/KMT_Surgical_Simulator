@@ -248,7 +248,9 @@ Score    = 100 · Rohscore / Rohscore des Experten
 
 Ein Lauf auf Expertenniveau ergibt also etwa 100.
 
-**Grenzzeit und Strafwerte (Vorschlag Paket 2 vom 16.12.2026, im Team zu bestätigen):**
+**Grenzzeit und Strafwerte (festgelegt von Paket 2 am 16.12.2026, Bestätigung im Team steht aus):**
+
+So erklärt: Für jede Sekunde, die man unter der Grenzzeit bleibt, gibt es einen Punkt. Jede Kollision kostet 5 Punkte, jede Sekunde in einer Sperrzone 2 Punkte.
 
 | Größe | Wert | Begründung |
 |---|---|---|
@@ -256,9 +258,10 @@ Ein Lauf auf Expertenniveau ergibt also etwa 100.
 | Strafe je Kollision | 5 s | Eine Berührung soll spürbar kosten, ungefähr so viel wie ein kleiner Umweg. Annahme |
 | Strafe für Zeit in der Sperrzone | 2 s je Sekunde Aufenthalt | Wer lange in einem Gefäß bleibt, macht mehr Schaden als bei kurzer Berührung. Annahme |
 | Abbruch | Wird die Grenzzeit erreicht, endet der Lauf, Rohscore = 0 | wie bei MISTELS: Zeit über der Grenzzeit gibt keine Punkte (Q11) |
-| Untergrenze | Score nicht unter 0 | negative Scores wären für Lernende verwirrend |
+| Untergrenze | Punkte und Score nicht unter 0 | negative Scores wären für Lernende verwirrend |
+| Anzeige | Spieler sieht die gesammelten Punkte (Rohscore) und den Score im Vergleich zum Experten (Experte = 100) | Punkte sind sofort verständlich; der Score macht Level unterschiedlicher Länge vergleichbar, wie die Normierung bei MISTELS (Q11) |
 
-Beispiel: Der Experte braucht 20 s ohne Kollision, also Grenzzeit 60 s und Rohscore des Experten 40. Eine Anfängerin braucht 35 s und hat 2 Kollisionen mit zusammen 1 s in der Sperrzone. Rohscore = 60 − 35 − (2 · 5 + 1 · 2) = 13, Score = 100 · 13 / 40 ≈ 33.
+Beispiel: Der Experte braucht 20 s ohne Kollision, also Grenzzeit 60 s und Rohscore des Experten 40. Eine Anfängerin braucht 35 s und hat 2 Kollisionen mit zusammen 1 s in der Sperrzone. Sie sammelt 60 − 35 = 25 Punkte für die Zeit, verliert 2 · 5 = 10 für die Kollisionen und 1 · 2 = 2 für die Sperrzone. Das ergibt 13 Punkte, der Experte hat 40. Score = 100 · 13 / 40 ≈ 33.
 
 Die Strafwerte sind Annahmen. Im Probelauf mit dem Prototyp prüfen wir, ob Anfänger und Geübte damit deutlich verschiedene Scores bekommen, und passen sie bei Bedarf an.
 

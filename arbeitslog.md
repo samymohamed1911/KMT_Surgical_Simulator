@@ -46,7 +46,7 @@ Erledigte Punkte bleiben stehen und bekommen das Datum in „Erledigt am“.
 | O2 | 14.12.2026 | PDFs zu Q01, Q02 und Q21 beschaffen | Paket 1 | offen | |
 | O3 | 15.12.2026 | Quellen ergänzen: Fitts, Fitts und Posner, SUS Fragebogen, Datenblätter ATmega328P und Poti | alle | erledigt: Q22 bis Q26, Poti Datenblatt stellvertretend bis das gekaufte Poti feststeht | 16.12.2026 |
 | O4 | 16.12.2026 | Level mit Fitts und Posner begründen | Paket 1 | Entwurf der Begründung in der Produktbeschreibung 7.4 (Fitts Q22, Fitts und Posner Q24), Paket 1 prüft | |
-| O5 | 16.12.2026 | Grenzzeit und Strafwerte für den Score festlegen | Paket 2 | Vorschlag steht in der Produktbeschreibung 8.3, Team muss bestätigen | |
+| O5 | 16.12.2026 | Grenzzeit und Strafwerte für den Score festlegen | Paket 2 | von Saif festgelegt (Produktbeschreibung 8.3): Grenzzeit 3 × Expertenzeit, 1 Punkt je Sekunde darunter, −5 je Kollision, −2 je Sekunde in der Sperrzone, Stopp bei der Grenzzeit, Anzeige als Punkte und als Score (Experte = 100); Bestätigung im Team steht aus | |
 | O6 | 16.12.2026 | Zielwert für A4 nach der ersten Messung am Prototyp festlegen | Paket 3 | offen | |
 | O7 | 15.12.2026 | Teileliste erstellen und bestellen | Paket 3 | Teileliste erstellt (`konzept/teileliste.md`), Bestellung offen | |
 | O8 | 15.12.2026 | Kardangelenk in CAD entwerfen, mit den Kontakten aus dem Maschinenbau | Paket 3 | offen | |
