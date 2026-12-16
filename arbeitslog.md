@@ -32,9 +32,9 @@ Jede Sitzung bekommt eine Zeile, die neueste steht unten. Arbeit mit einer KI ve
 
 | Datum | Entscheidung | Begründung | Wer | Status |
 |---|---|---|---|---|
-| 03.12.2026 | Steuerung über einen selbstgebauten Laparoskopie Controller statt Maus und Tastatur | Ein Trainingsgerät soll dieselben Bewegungen verlangen wie der echte Eingriff. Der Maus fehlen der Drehpunkt am Trokar und die spiegelverkehrte Bewegung (Fulcrum Effekt). | Samy | vom Team zu bestätigen |
-| 03.12.2026 | Ghost Modus als Teil des Feedbacks | Lernende sehen direkt, wo und wie sie von einem Referenzlauf abweichen, statt nur einen Score zu bekommen. | Samy | vom Team zu bestätigen |
-| 03.12.2026 | Maus bleibt als Vergleich und Plan B | Der Vergleich Maus gegen Controller wird ein Testpunkt; außerdem Absicherung, falls die Hardware ausfällt. | Samy | vom Team zu bestätigen |
+| 03.12.2026 | Steuerung über einen selbstgebauten Laparoskopie Controller statt Maus und Tastatur | Ein Trainingsgerät soll dieselben Bewegungen verlangen wie der echte Eingriff. Der Maus fehlen der Drehpunkt am Trokar und die spiegelverkehrte Bewegung (Fulcrum Effekt). | Samy | vom Team bestätigt |
+| 03.12.2026 | Ghost Modus als Teil des Feedbacks | Lernende sehen direkt, wo und wie sie von einem Referenzlauf abweichen, statt nur einen Score zu bekommen. | Samy | vom Team bestätigt |
+| 03.12.2026 | Maus bleibt als Vergleich und Plan B | Der Vergleich Maus gegen Controller wird ein Testpunkt; außerdem Absicherung, falls die Hardware ausfällt. | Samy | vom Team bestätigt |
 | 10.12.2026 | Spielkonzept: Trokar an einer Box, Ziele und Hindernisse als kritische Strukturen, Score auf Basis der Expertenzeit, Training der invertierten Bewegung, voraussichtlich 5 Level | Das Spiel soll genau die Fertigkeit trainieren, die den Einstieg in die Laparoskopie erschwert: die spiegelverkehrte Bewegung am Drehpunkt (Fulcrum Effekt) | Team | beschlossen |
 | 14.12.2026 | Quellenliste bereinigt und ohne Lücken neu nummeriert | Dubletten und eine doppelte Nummer hätten zu falschen Verweisen geführt. Neu nummeriert wurde jetzt, weil noch keine PDFs abgelegt waren und die Anforderungen ohnehin neu erarbeitet werden. | Samy | umgesetzt, Team informieren |
 | 15.12.2026 | Freiheitsgrade: zwei Kippwinkel Muss, Einschubtiefe Soll, Greifen per Taster Kann, Rotation um die Schaftachse vorerst nicht | Für die Position der Spitze im 2D Spiel reichen die Winkel; die Tiefe bringt die Skalierung (Q14); die Rotation ist in 2D kaum sichtbar | Team | beschlossen |
@@ -44,7 +44,7 @@ Jede Sitzung bekommt eine Zeile, die neueste steht unten. Arbeit mit einer KI ve
 | 16.12.2026 | 5 Level: Orientierung, Präzision, Sperrzonen, Gefäß folgen, Transfer | steigende Schwierigkeit, Level 5 angelehnt an den Peg Transfer (Q11) | Team | beschlossen, Begründung durch Paket 1 am 16.12.2026 geprüft (Q01, Q02, Q11, Q22, Q24) |
 | 16.12.2026 | A4 Tiefengenauigkeit von Muss auf Soll, Zielwert nach eigener Messung am Prototyp | keine Quelle deckt 2 mm; Datenblatt nennt bis ±20 mm (Q18); die 0,94 mm aus Q14 gelten nicht für die Tiefe | Team | beschlossen |
 | 16.12.2026 | Nur ein Instrument, als Grenze dokumentiert | Fokus auf den Fulcrum Effekt, Budget unter 50 €; FLS Übungen sind beidhändig (Q11) | Team | beschlossen |
-| 16.12.2026 | Keine Expertendaten aus der Uniklinik; Referenz für Ghost und Score liefert ein Teammitglied nach Training bis zum Plateau, gekennzeichnet als „geübter Nutzer“ | Ethik, Einwilligung und Kliniktermine sind im Projektzeitraum kaum zu schaffen; Grenze in der Produktbeschreibung dokumentiert | Saif | vom Team zu bestätigen |
+| 16.12.2026 | Keine Expertendaten aus der Uniklinik; Referenz für Ghost und Score liefert ein Teammitglied nach Training bis zum Plateau, gekennzeichnet als „geübter Nutzer“ | Ethik, Einwilligung und Kliniktermine sind im Projektzeitraum kaum zu schaffen; Grenze in der Produktbeschreibung dokumentiert | Saif | vom Team bestätigt |
 
 ## Offene Punkte
 
