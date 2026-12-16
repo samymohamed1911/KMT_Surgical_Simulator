@@ -7,7 +7,7 @@ Thema 2: Surgical Training Simulator.
 
 | Name | Paket | Kontakt |
 |---|---|---|
-| Samy | 3 | | samy.mohamed@st.ovgu.de |
+| Samy | 3 | samy.mohamed@st.ovgu.de |
 | Saif | 2 | |
 | Mariam | 1 | |
 
