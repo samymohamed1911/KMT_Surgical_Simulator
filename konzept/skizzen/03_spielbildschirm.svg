@@ -36,5 +36,5 @@
 <text x="778" y="530">Ghost: Referenzlauf, halbtransparent</text>
 <line x1="380" y1="440" x2="770" y2="580" stroke="#888" stroke-width="1"/><circle cx="380" cy="440" r="2.5" fill="#888"/>
 <text x="778" y="585">aktives Ziel (grün)</text>
-<text x="778" y="602" fill="#555" font-size="12">zählt nur mit Spitze am Boden</text>
+<text x="778" y="602" fill="#555" font-size="12">zählt nach 0,5 s im Kreis</text>
 <text x="30" y="625" fill="#555" font-size="12">Der Bildschirm zeigt nur dieses Bild, nicht die Box. Oben im Bild ist die Seite, die von der Nutzerin wegzeigt.</text></svg>
