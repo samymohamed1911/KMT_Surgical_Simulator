@@ -26,6 +26,7 @@ Jede Sitzung bekommt eine Zeile, die neueste steht unten. Arbeit mit einer KI ve
 | 16.12.2026 | Saif mit Claude | Vier Skizzen erstellt: Aufbau des Controllers, Systemübersicht, Spielbildschirm, Level | `konzept/skizzen/` |
 | 16.12.2026 | Mariam mit Claude | Quellennummern in Paket 1 an die Umnummerierung angepasst; Q01 und Q02 als PDF abgelegt (O2); Level Begründung in Produktbeschreibung 7.4 geprüft und überarbeitet (O4); KI Chats abgelegt (gekürzt um private Teile wie Login und VPN Einrichtung) | `quellen/pdfs/`, `konzept/produktbeschreibung.md`, `ki_chats/20261216_Claude_Opus5.5_Mariam_Paket1_Review.pdf` |
 | 16.12.2026 | Mariam mit Claude | Produktbeschreibung aus Sicht Paket 1 geprüft: Quellenbereich korrigiert, Aussage zu Trainingsboxen berichtigt, Fulcrum Effekt und Komplikationen belegt (Q01, Q02), Feedback und Grenzen ergänzt, 7.4 präzisiert | `konzept/produktbeschreibung.md` |
+| 16.12.2026 | Samy mit Claude | Anforderungen A1 bis A37 mit Wert, Testmethode, Begründung und Quelle formuliert, A1 bis A8 überarbeitet. Produktbeschreibung (6.5, 6.7, 7.3, 8.1, 12) und Beschriftungen in Skizze 1 und 3 angeglichen, Quellen Q27 bis Q29 und Termine im README ergänzt, KI Chats von Samy abgelegt | `konzept/anforderungen.md`, `konzept/produktbeschreibung.md`, `konzept/skizzen/`, `quellen/quellen.md`, `ki_chats/20261216_Claude_Opus5.5_Samy_Anforderungen.pdf` |
 
 ## Entscheidungen
 
@@ -51,7 +52,7 @@ Erledigte Punkte bleiben stehen und bekommen das Datum in „Erledigt am“.
 
 | Nr | Seit | Offener Punkt | Wer | Status | Erledigt am |
 |---|---|---|---|---|---|
-| O1 | 16.12.2026 | KI Chat vom 14. bis 16.12.2026 als PDF in `ki_chats/` ablegen | Samy | offen | |
+| O1 | 16.12.2026 | KI Chat vom 14. bis 16.12.2026 als PDF in `ki_chats/` ablegen | Samy | erledigt | 16.12.2026 |
 | O2 | 14.12.2026 | PDFs zu Q01, Q02 und Q21 beschaffen | Paket 1 | teilweise: Q01 und Q02 abgelegt, Q21 offen | |
 | O3 | 15.12.2026 | Quellen ergänzen: Fitts, Fitts und Posner, SUS Fragebogen, Datenblätter ATmega328P und Poti | alle | erledigt: Q22 bis Q26, Poti Datenblatt stellvertretend bis das gekaufte Poti feststeht | 16.12.2026 |
 | O4 | 16.12.2026 | Level mit Fitts und Posner begründen | Paket 1 | erledigt: Begründung in Produktbeschreibung 7.4 geprüft und überarbeitet(Q01, Q02, Q11); Q22 und Q24 noch nicht im Volltext geprüft | 16.12.2026 |
