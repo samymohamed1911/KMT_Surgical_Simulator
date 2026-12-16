@@ -17,6 +17,7 @@ Jede Sitzung bekommt eine Zeile, die neueste steht unten. Arbeit mit einer KI ve
 | 16.12.2026 | Samy mit Claude, Entscheidungen im Team | Offene Punkte der Produktbeschreibung entschieden (Score, Level, A4, ein Instrument; siehe Entscheidungen). Anforderungen Paket 3 angepasst (A4, Quellennummern korrigiert), Notiz zu Q14 korrigiert, nicht gewählte Varianten in `verworfen/` eingetragen, Tabelle „Offene Punkte“ angelegt | `konzept/produktbeschreibung.md`, `konzept/anforderungen.md`, `quellen/quellen.md`, `verworfen/verworfen.md`, gleicher KI Chat |
 | 16.12.2026 | Saif mit Claude | Paket 2: zwei Quellen ergänzt, Derossis 1998 für Grenzzeit und Strafwerte des Scores (O5) und Winter 2009 für Butterworth Tiefpass und Grenzfrequenz | Q22 und Q23 in `quellen/quellen.md`, wieder entfernt (siehe nächste Zeile) |
 | 16.12.2026 | Saif mit Claude | Offener Punkt O3 teilweise: Fitts 1954 (Q22) und SUS nach Brooke 1996 (Q23) als Quellen ergänzt. Sie ersetzen die kurz zuvor eingetragenen Q22 (Derossis 1998) und Q23 (Winter 2009). Fitts und Posner 1967 und die Datenblätter ATmega328P und Poti waren kurz als Q23 bis Q26 eingetragen und wurden wieder entfernt, sie bleiben in O3 offen | Q22 und Q23 in `quellen/quellen.md` |
+| 16.12.2026 | Saif mit Claude | Offene Punkte bearbeitet: Vorschlag für Grenzzeit und Strafwerte (O5), Teileliste (O7), Quellenverweise Q22 (Fitts, Level 2) und Q23 (SUS) in der Produktbeschreibung nachgetragen | `konzept/produktbeschreibung.md`, `konzept/teileliste.md` |
 
 ## Entscheidungen
 
@@ -44,10 +45,10 @@ Erledigte Punkte bleiben stehen und bekommen das Datum in „Erledigt am“.
 | O1 | 16.12.2026 | KI Chat vom 14. bis 16.12.2026 als PDF in `ki_chats/` ablegen | Samy | offen | |
 | O2 | 14.12.2026 | PDFs zu Q01, Q02 und Q21 beschaffen | Paket 1 | offen | |
 | O3 | 15.12.2026 | Quellen ergänzen: Fitts, Fitts und Posner, SUS Fragebogen, Datenblätter ATmega328P und Poti | alle | teilweise: Fitts (Q22) und SUS (Q23) erledigt, offen sind noch Fitts und Posner sowie die Datenblätter ATmega328P und Poti | |
-| O4 | 16.12.2026 | Level mit Fitts und Posner begründen | Paket 1 | offen | |
-| O5 | 16.12.2026 | Grenzzeit und Strafwerte für den Score festlegen | Paket 2 | offen | |
+| O4 | 16.12.2026 | Level mit Fitts und Posner begründen | Paket 1 | teilweise: Level 2 mit Fitts (Q22) begründet; Fitts und Posner fehlt noch als Quelle (siehe O3) | |
+| O5 | 16.12.2026 | Grenzzeit und Strafwerte für den Score festlegen | Paket 2 | Vorschlag steht in der Produktbeschreibung 8.3, Team muss bestätigen | |
 | O6 | 16.12.2026 | Zielwert für A4 nach der ersten Messung am Prototyp festlegen | Paket 3 | offen | |
-| O7 | 15.12.2026 | Teileliste erstellen und bestellen | Paket 3 | offen | |
+| O7 | 15.12.2026 | Teileliste erstellen und bestellen | Paket 3 | Teileliste erstellt (`konzept/teileliste.md`), Bestellung offen | |
 | O8 | 15.12.2026 | Kardangelenk in CAD entwerfen, mit den Kontakten aus dem Maschinenbau | Paket 3 | offen | |
 | O9 | 15.12.2026 | Expertendaten: Kontakt zur Uniklinik herstellen, Ethik und Einwilligung mit Knüppel klären | alle | offen | |
 | O10 | 16.12.2026 | Status der Entscheidungen vom 03.12.2026 bestätigen | Team | offen | |

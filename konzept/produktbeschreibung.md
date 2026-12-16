@@ -109,7 +109,7 @@ Vorbilder aus der Literatur:
 | Mikrocontroller | Arduino Nano V3 | vorhanden | 0 € |
 | Kalibrierlehre | 3D gedruckte Winkellehre 0°, ±15°, ±30° | Kalibrierung ist nötig (Q13, Q14) | im Filament enthalten |
 
-Gesamt: ca. 30 bis 50 €. Druck und Holz aus der Uni drücken die Kosten nach unten. Die genaue Teileliste erstellt Paket 3.
+Gesamt: ca. 30 bis 50 €. Druck und Holz aus der Uni drücken die Kosten nach unten. Die genaue Teileliste steht in `konzept/teileliste.md`.
 
 ### 6.4 Elektrik
 
@@ -204,7 +204,7 @@ Die Maus bewegt die Spitze direkt, ohne Spiegelung. Optional lässt sich die Spi
 | Level | Aufgabe | Lernziel | Schwierigkeit steigt durch |
 |---|---|---|---|
 | 1 Orientierung | 5 große Ziele nacheinander antippen, keine Hindernisse | die Spiegelung verstehen | nichts, Einstieg |
-| 2 Präzision | kleinere Ziele, größere Abstände | genaues Zielen | kleinere Ziele und längere Wege (Fitts, Quelle fehlt noch) |
+| 2 Präzision | kleinere Ziele, größere Abstände | genaues Zielen | kleinere Ziele und längere Wege (Fitts Gesetz, Q22) |
 | 3 Sperrzonen | Ziele zwischen Gefäßen und Nerven | kritische Strukturen meiden | enge Durchgänge |
 | 4 Gefäß folgen | einem Pfad durch einen Korridor folgen, ohne die Wand zu berühren | ruhige, glatte Führung | schmaler Korridor, Kurven |
 | 5 Transfer | Objekte greifen und an Hindernissen vorbei ablegen, angelehnt an den Peg Transfer aus FLS (Q11) | Ablauf aus mehreren Schritten | Hindernisse; optional wechselnde Bildspiegelung (Q02) |
@@ -244,7 +244,21 @@ Rohscore = Grenzzeit − eigene Zeit − Strafpunkte
 Score    = 100 · Rohscore / Rohscore des Experten
 ```
 
-Ein Lauf auf Expertenniveau ergibt also etwa 100. Grenzzeit und Strafwerte pro Kollision legt Paket 2 fest. Ein Startwert wäre zum Beispiel: Grenzzeit gleich dreifache Expertenzeit, 5 s Strafe pro Kollision (Annahme).
+Ein Lauf auf Expertenniveau ergibt also etwa 100.
+
+**Grenzzeit und Strafwerte (Vorschlag Paket 2 vom 16.12.2026, im Team zu bestätigen):**
+
+| Größe | Wert | Begründung |
+|---|---|---|
+| Grenzzeit je Level | 3 × Expertenzeit des Levels | MISTELS legt je Übung eine feste Grenzzeit fest (Q11). Wir haben noch keine eigenen Daten, deshalb hängt sie an der Expertenzeit: Auch langsame Anfänger bleiben darunter und bekommen einen Score über 0 |
+| Strafe je Kollision | 5 s | Eine Berührung soll spürbar kosten, ungefähr so viel wie ein kleiner Umweg. Annahme |
+| Strafe für Zeit in der Sperrzone | 2 s je Sekunde Aufenthalt | Wer lange in einem Gefäß bleibt, macht mehr Schaden als bei kurzer Berührung. Annahme |
+| Abbruch | Wird die Grenzzeit erreicht, endet der Lauf, Rohscore = 0 | wie bei MISTELS: Zeit über der Grenzzeit gibt keine Punkte (Q11) |
+| Untergrenze | Score nicht unter 0 | negative Scores wären für Lernende verwirrend |
+
+Beispiel: Der Experte braucht 20 s ohne Kollision, also Grenzzeit 60 s und Rohscore des Experten 40. Eine Anfängerin braucht 35 s und hat 2 Kollisionen mit zusammen 1 s in der Sperrzone. Rohscore = 60 − 35 − (2 · 5 + 1 · 2) = 13, Score = 100 · 13 / 40 ≈ 33.
+
+Die Strafwerte sind Annahmen. Im Probelauf mit dem Prototyp prüfen wir, ob Anfänger und Geübte damit deutlich verschiedene Scores bekommen, und passen sie bei Bedarf an.
 
 Die Bewegungsmetriken (Weglänge, Glätte, DTW) fließen zunächst nicht in den Score ein. Sie erscheinen getrennt als Bewegungsprofil im Vergleich zum Experten. Eigene Gewichte könnten wir ohne Validierung nicht begründen.
 
@@ -288,7 +302,7 @@ Wir sammeln Belege für die Gültigkeit unserer Bewertung nach dem Rahmen von Me
 | Zusammenhang mit anderen Variablen | Experten erzielen höhere Scores als Anfänger; Vergleich Maus gegen Controller |
 | Konsequenzen | Score dient nur dem Training, nicht der Bewertung von Personen |
 
-Testkonzept: Anfänger gegen Geübte, Maus gegen Controller, SUS Fragebogen zur Bedienbarkeit (Quelle fehlt noch). Im Projektzeitraum ist eine Pilotstudie mit wenigen Personen realistisch, keine statistisch belastbare Studie.
+Testkonzept: Anfänger gegen Geübte, Maus gegen Controller, SUS Fragebogen zur Bedienbarkeit (Q23). Im Projektzeitraum ist eine Pilotstudie mit wenigen Personen realistisch, keine statistisch belastbare Studie.
 
 ## 11. Datenschutz und Grenzen
 
