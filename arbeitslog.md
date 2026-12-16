@@ -15,8 +15,8 @@ Jede Sitzung bekommt eine Zeile, die neueste steht unten. Arbeit mit einer KI ve
 | 14.12.2026 | Samy | Quellenliste mit Claude geprüft und bereinigt: sieben Dubletten zusammengeführt, doppelte Nummer Q24 aufgelöst, ohne Lücken neu nummeriert (jetzt Q01 bis Q21), Angaben vereinheitlicht und korrigiert (Q03 Band 171, Q09 DOI, Journal bei Q10 und Q11). Zuordnung alt zu neu siehe unten | `quellen/quellen.md`, gleicher KI Chat wie am 11.12.2026 |
 | 14. bis 15.12.2026 | Samy mit Claude, Entscheidungen im Team | 18 Quell PDFs ausgewertet, Sensorik und Software entschieden (siehe Entscheidungen), Entwurf der Produktbeschreibung für das Statusinterview erstellt. Dabei gefunden: Anforderung A4 (Tiefe ≤ 2 mm) ist durch keine Quelle gedeckt (Q14 misst Linienlängen, nicht die Tiefe; Q18 nennt bis ±20 mm); Quellennummern in `konzept/anforderungen.md` sind seit der Umnummerierung veraltet; Score Vorschlag nach MISTELS (Q11). Offen: Score Details, Level Begründung, A4, Expertendaten | `konzept/produktbeschreibung.md`, `ki_chats/20261214_Claude_Opus5.5_Samy_Produktbeschreibung.pdf` |
 | 16.12.2026 | Samy mit Claude, Entscheidungen im Team | Offene Punkte der Produktbeschreibung entschieden (Score, Level, A4, ein Instrument; siehe Entscheidungen). Anforderungen Paket 3 angepasst (A4, Quellennummern korrigiert), Notiz zu Q14 korrigiert, nicht gewählte Varianten in `verworfen/` eingetragen, Tabelle „Offene Punkte“ angelegt | `konzept/produktbeschreibung.md`, `konzept/anforderungen.md`, `quellen/quellen.md`, `verworfen/verworfen.md`, gleicher KI Chat |
-| 16.12.2026 | Saif mit Claude | Paket 2: zwei Quellen ergänzt, Derossis 1998 für Grenzzeit und Strafwerte des Scores (O5) und Winter 2009 für Butterworth Tiefpass und Grenzfrequenz | Q22 und Q23 in `quellen/quellen.md` |
-| 16.12.2026 | Saif mit Claude | Offenen Punkt O3 erledigt: Fitts 1954, Fitts und Posner 1967, SUS (Brooke 1996), Datenblätter ATmega328P und Poti (Bourns PTV09, stellvertretend) als Quellen ergänzt | Q24 bis Q28 in `quellen/quellen.md` |
+| 16.12.2026 | Saif mit Claude | Paket 2: zwei Quellen ergänzt, Derossis 1998 für Grenzzeit und Strafwerte des Scores (O5) und Winter 2009 für Butterworth Tiefpass und Grenzfrequenz | Q22 und Q23 in `quellen/quellen.md`, wieder entfernt (siehe nächste Zeile) |
+| 16.12.2026 | Saif mit Claude | Offenen Punkt O3 erledigt: Fitts 1954, Fitts und Posner 1967, SUS (Brooke 1996), Datenblätter ATmega328P und Poti (Bourns PTV09, stellvertretend) als Quellen ergänzt. Sie ersetzen die kurz zuvor eingetragenen Q22 (Derossis 1998) und Q23 (Winter 2009), die Nummern Q22 und Q23 sind neu vergeben | Q22 bis Q26 in `quellen/quellen.md` |
 
 ## Entscheidungen
 
@@ -43,7 +43,7 @@ Erledigte Punkte bleiben stehen und bekommen das Datum in „Erledigt am“.
 |---|---|---|---|---|---|
 | O1 | 16.12.2026 | KI Chat vom 14. bis 16.12.2026 als PDF in `ki_chats/` ablegen | Samy | offen | |
 | O2 | 14.12.2026 | PDFs zu Q01, Q02 und Q21 beschaffen | Paket 1 | offen | |
-| O3 | 15.12.2026 | Quellen ergänzen: Fitts, Fitts und Posner, SUS Fragebogen, Datenblätter ATmega328P und Poti | alle | erledigt (Q24 bis Q28), Poti Datenblatt stellvertretend | 16.12.2026 |
+| O3 | 15.12.2026 | Quellen ergänzen: Fitts, Fitts und Posner, SUS Fragebogen, Datenblätter ATmega328P und Poti | alle | erledigt (Q22 bis Q26), Poti Datenblatt stellvertretend | 16.12.2026 |
 | O4 | 16.12.2026 | Level mit Fitts und Posner begründen | Paket 1 | offen | |
 | O5 | 16.12.2026 | Grenzzeit und Strafwerte für den Score festlegen | Paket 2 | offen | |
 | O6 | 16.12.2026 | Zielwert für A4 nach der ersten Messung am Prototyp festlegen | Paket 3 | offen | |
