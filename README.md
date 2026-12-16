@@ -7,7 +7,7 @@ Thema 2: Surgical Training Simulator.
 
 | Name | Paket | Kontakt |
 |---|---|---|
-| Samy | 3 | |
+| Samy | 3 | | samy.mohamed@st.ovgu.de |
 | Saif | 2 | |
 | Mariam | 1 | |
 
@@ -47,7 +47,6 @@ Während der Übung zeichnet die Software die Bewegung des Instruments auf. Dana
 | Was | Wie |
 |---|---|
 | Kommunikation | Whatsapp Gruppe/Zoom Meetings |
-| Treffen | offen |
 | Aufgabenverteilung | Rechercheplan als Claude Doc: https://claude.ai/artifact/CwhmvhvyMeyNyBjdLCq2QK |
 | Versionierung | dieses git Repository, jede Sitzung endet mit einem Commit |
 
