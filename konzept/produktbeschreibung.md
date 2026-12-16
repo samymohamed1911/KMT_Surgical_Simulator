@@ -38,7 +38,7 @@ Diese Grundfertigkeit sollte man üben, bevor man am Patienten arbeitet. Dafür 
 | Controller misst zwei Kippwinkel | Einschubtiefe per ToF Sensor | Greifen per Taster am Griff | Kraftrückmeldung |
 | 2D Spiel mit 5 Leveln, Zielen und Hindernissen | Ghost Vergleich per DTW | Modus mit wechselnder Bildspiegelung (Q02) | 3D Darstellung |
 | Kollisionserkennung | Replay und Fehlerkarte | Klassifikator Anfänger/Geübt (Q06) | zwei Instrumente gleichzeitig |
-| Aufzeichnung mit Zeitstempel (CSV) | Expertendaten von Chirurgen der Uniklinik | Rotation um die Schaftachse per Maussensor (Q13) | atmender Patient, Stressmessung, Webcam (zurückgestellt) |
+| Aufzeichnung mit Zeitstempel (CSV) | Referenzdaten von einem geübten Teammitglied | Rotation um die Schaftachse per Maussensor (Q13) | atmender Patient, Stressmessung, Webcam (zurückgestellt) |
 | Score und Auswertung nach jedem Lauf | Lernkurve über mehrere Versuche | | |
 | Ghost als Wiedergabe eines Referenzlaufs | | | |
 | Maus als Vergleich und Plan B | | | |
@@ -278,22 +278,20 @@ Die Bewegungsmetriken (Weglänge, Glätte, DTW) fließen zunächst nicht in den 
 
 Der Ghost wird in den ersten Versuchen eines Levels gezeigt und kann später ausgeschaltet werden. So lernt man mit Hilfe, wird aber nicht von ihr abhängig (Q21).
 
-## 9. Expertendaten für den Ghost
+## 9. Referenzdaten für den Ghost
 
-**Ziel:** Echte Laparoskopiker der Uniklinik Magdeburg spielen jedes Level.
+**Entscheidung vom 16.12.2026:** Keine Messungen mit Chirurginnen und Chirurgen der Uniklinik (siehe `verworfen/verworfen.md`). Die Referenz liefert das Team selbst.
 
-**Vorschlag:**
+**Vorgehen:**
 
-1. Mindestens 3 Expertinnen oder Experten (über 100 Eingriffe, Q06).
-2. Jeder Experte macht pro Level einen Eingewöhnungslauf und danach 3 gewertete Läufe.
+1. Ein Teammitglied trainiert jedes Level, bis sein Score über mehrere Läufe nicht mehr steigt (Plateau).
+2. Danach macht es pro Level 3 gewertete Läufe.
 3. Referenzzeit ist der Median der gewerteten Läufe.
 4. Der Ghost ist der Lauf, der diesem Median am nächsten liegt.
 
-**Organisation:** Kontakt über Knüppel oder die chirurgische Klinik, Termin nach der Weihnachtspause. Pro Person etwa 30 Minuten, das Gerät kommt mit in die Klinik.
+Die Referenz wird überall klar als „geübter Nutzer“ gekennzeichnet, nicht als chirurgischer Experte. Wo in diesem Dokument „Experte“ steht, ist diese Referenz gemeint.
 
-**Fallback:** Ein Teammitglied trainiert, bis sein Score nicht mehr steigt, und liefert die Referenz. Sie wird klar als „geübter Nutzer“ gekennzeichnet, nicht als Experte.
-
-Nebeneffekt: Die Expertendaten sind zugleich Validierungsdaten (Abschnitt 10).
+Vorteil: keine Ethik Freigabe und keine Termine in der Klinik nötig, die Daten liegen vor dem Abschlussinterview vor. Nachteil: Der Score sagt nur, wie nah man an einem geübten Laien ist, nicht an einem echten Chirurgen. Das steht als Grenze in Abschnitt 11.
 
 ## 10. Validierung und Tests
 
@@ -301,10 +299,10 @@ Wir sammeln Belege für die Gültigkeit unserer Bewertung nach dem Rahmen von Me
 
 | Quelle der Evidenz | Unser Beleg |
 |---|---|
-| Inhalt | Level angelehnt an FLS (Q10, Q11), Rückmeldung der Experten zu den Leveln |
+| Inhalt | Level angelehnt an FLS (Q10, Q11) |
 | Antwortprozess (Qualitätssicherung) | technische Tests A1 bis A8, gleiche Anleitung für alle, Kalibrierprotokoll |
 | Innere Struktur (Zuverlässigkeit) | Wiederholungsläufe derselben Person streuen wenig |
-| Zusammenhang mit anderen Variablen | Experten erzielen höhere Scores als Anfänger; Vergleich Maus gegen Controller |
+| Zusammenhang mit anderen Variablen | Geübte (Referenz nach Training) erzielen höhere Scores als Anfänger; Vergleich Maus gegen Controller |
 | Konsequenzen | Score dient nur dem Training, nicht der Bewertung von Personen |
 
 Testkonzept: Anfänger gegen Geübte, Maus gegen Controller, SUS Fragebogen zur Bedienbarkeit (Q23). Im Projektzeitraum ist eine Pilotstudie mit wenigen Personen realistisch, keine statistisch belastbare Studie.
@@ -317,7 +315,7 @@ Testkonzept: Anfänger gegen Geübte, Maus gegen Controller, SUS Fragebogen zur 
 * Die Zuordnung zu Namen liegt getrennt auf Papier beim Team.
 * Schriftliche Einwilligung mit Zweck und Datenarten (Bewegungsdaten, Erfahrungsstufe).
 * Löschung nach Projektende (Annahme).
-* Ob für Läufe mit Klinikpersonal eine Ethik Freigabe nötig ist, klären wir mit Knüppel.
+* Getestet wird nur mit Freiwilligen aus dem Studienumfeld, nicht mit Klinikpersonal oder Patienten.
 
 **Grenzen:**
 
@@ -326,6 +324,7 @@ Testkonzept: Anfänger gegen Geübte, Maus gegen Controller, SUS Fragebogen zur 
 3. Keine echte Kameraführung; die Sicht ist fest.
 4. Die Tiefenmessung ist ungenauer als die Winkelmessung (Q18).
 5. Bewegungsanalyse ersetzt keine Beurteilung durch Ausbilder (Q08).
+6. Die Referenz ist ein geübter Laie, kein Chirurg. Der Score misst den Abstand zu diesem Laien, nicht zu echtem Expertenniveau.
 
 ## 12. Umsetzbarkeit nach den Quellen
 
@@ -341,7 +340,7 @@ Testkonzept: Anfänger gegen Geübte, Maus gegen Controller, SUS Fragebogen zur 
 | Zeit, Weglänge, Tiefenweg, Kollisionen, Score | realistisch | einfache Formeln (Q06, Q11) |
 | SPARC Glätte | mühsam | Formel anspruchsvoll, Referenzcode der Autoren ist öffentlich (Q04) |
 | DTW Ghost Vergleich | realistisch | bekannter Algorithmus, mit Band schnell (Q19) |
-| Expertendaten von Chirurgen | sehr schwierig | Termine in der Klinik, wenig Zeit nach der Weihnachtspause; Fallback vorhanden |
+| Referenzdaten | realistisch | ein Teammitglied trainiert bis zum Plateau (Abschnitt 9); Messungen mit Chirurgen verworfen |
 | Validierung mit belastbarer Statistik | sehr schwierig | zu wenige Teilnehmende im Projektzeitraum; Pilotstudie ist realistisch |
 | Klassifikator Anfänger/Geübt | sehr schwierig | selbst Q06 ordnete mit 31 Personen nur 23 richtig ein |
 | Rotation per optischem Maussensor | mühsam | Linsenabstand 2,25 bis 3 mm und raue Oberfläche nötig (Q13) |
