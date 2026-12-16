@@ -109,7 +109,7 @@ Vorbilder aus der Literatur:
 | Mikrocontroller | Arduino Nano V3 | vorhanden | 0 € |
 | Kalibrierlehre | 3D gedruckte Winkellehre 0°, ±15°, ±30° | Kalibrierung ist nötig (Q13, Q14) | im Filament enthalten |
 
-Gesamt: ca. 30 bis 50 €. Druck und Holz aus der Uni drücken die Kosten nach unten. Die genaue Teileliste erstellt Paket 3.
+Gesamt: ca. 30 bis 50 €. Druck und Holz aus der Uni drücken die Kosten nach unten. Die genaue Teileliste steht in `konzept/teileliste.md`.
 
 ### 6.4 Elektrik
 
@@ -146,7 +146,7 @@ Das Minuszeichen bei x ist der Fulcrum Effekt: Die Hand geht nach rechts, die Sp
 
 Fällt der Tiefensensor aus, rechnet die Software mit festem d weiter. Das Spiel funktioniert dann weiter, nur ohne Skalierung.
 
-**Auflösung (Annahme, Herleitung):** Ein Poti mit etwa 270° Drehwinkel am 10 Bit Wandler des Nano ergibt ca. 0,26° pro Schritt. Das erfüllt A2 (≤ 0,5°). Dafür fehlen noch das Datenblatt des ATmega328P und ein Poti Datenblatt als Quelle.
+**Auflösung (Annahme, Herleitung):** Ein Poti mit etwa 270° Drehwinkel am 10 Bit Wandler des Nano ergibt ca. 0,26° pro Schritt. Das erfüllt A2 (≤ 0,5°). Quellen: 10 Bit Wandler des ATmega328P (Q25), Drehwinkel eines typischen B10K Potis 280° ±10° (Q26).
 
 ### 6.7 Kalibrierung
 
@@ -204,10 +204,12 @@ Die Maus bewegt die Spitze direkt, ohne Spiegelung. Optional lässt sich die Spi
 | Level | Aufgabe | Lernziel | Schwierigkeit steigt durch |
 |---|---|---|---|
 | 1 Orientierung | 5 große Ziele nacheinander antippen, keine Hindernisse | die Spiegelung verstehen | nichts, Einstieg |
-| 2 Präzision | kleinere Ziele, größere Abstände | genaues Zielen | kleinere Ziele und längere Wege (Fitts, Quelle fehlt noch) |
+| 2 Präzision | kleinere Ziele, größere Abstände | genaues Zielen | kleinere Ziele und längere Wege (Fitts Gesetz, Q22) |
 | 3 Sperrzonen | Ziele zwischen Gefäßen und Nerven | kritische Strukturen meiden | enge Durchgänge |
 | 4 Gefäß folgen | einem Pfad durch einen Korridor folgen, ohne die Wand zu berühren | ruhige, glatte Führung | schmaler Korridor, Kurven |
 | 5 Transfer | Objekte greifen und an Hindernissen vorbei ablegen, angelehnt an den Peg Transfer aus FLS (Q11) | Ablauf aus mehreren Schritten | Hindernisse; optional wechselnde Bildspiegelung (Q02) |
+
+**Begründung der Reihenfolge (Entwurf, Paket 1 prüft):** Motorisches Lernen läuft in drei Phasen ab (Q24). In der kognitiven Phase muss man erst verstehen, was zu tun ist: Level 1 erklärt nur die Spiegelung am Drehpunkt. In der assoziativen Phase wird die Bewegung durch Üben genauer und Fehler werden seltener: Level 2 bis 4 verlangen schrittweise mehr Genauigkeit. Nach dem Fitts Gesetz wird eine Zielbewegung schwerer, wenn das Ziel kleiner und weiter weg ist (Q22); genau so steigt Level 2 an. In der autonomen Phase läuft die Bewegung fast automatisch und der Kopf ist frei für den Ablauf: Level 5 kombiniert mehrere Schritte.
 
 Ohne Taster gilt ein Objekt als gegriffen, wenn die Spitze 0,5 s darauf verweilt (Annahme).
 
@@ -244,7 +246,24 @@ Rohscore = Grenzzeit − eigene Zeit − Strafpunkte
 Score    = 100 · Rohscore / Rohscore des Experten
 ```
 
-Ein Lauf auf Expertenniveau ergibt also etwa 100. Grenzzeit und Strafwerte pro Kollision legt Paket 2 fest. Ein Startwert wäre zum Beispiel: Grenzzeit gleich dreifache Expertenzeit, 5 s Strafe pro Kollision (Annahme).
+Ein Lauf auf Expertenniveau ergibt also etwa 100.
+
+**Grenzzeit und Strafwerte (festgelegt von Paket 2 am 16.12.2026, Bestätigung im Team steht aus):**
+
+So erklärt: Für jede Sekunde, die man unter der Grenzzeit bleibt, gibt es einen Punkt. Jede Kollision kostet 5 Punkte, jede Sekunde in einer Sperrzone 2 Punkte.
+
+| Größe | Wert | Begründung |
+|---|---|---|
+| Grenzzeit je Level | 3 × Expertenzeit des Levels | MISTELS legt je Übung eine feste Grenzzeit fest (Q11). Wir haben noch keine eigenen Daten, deshalb hängt sie an der Expertenzeit: Auch langsame Anfänger bleiben darunter und bekommen einen Score über 0 |
+| Strafe je Kollision | 5 s | Eine Berührung soll spürbar kosten, ungefähr so viel wie ein kleiner Umweg. Annahme |
+| Strafe für Zeit in der Sperrzone | 2 s je Sekunde Aufenthalt | Wer lange in einem Gefäß bleibt, macht mehr Schaden als bei kurzer Berührung. Annahme |
+| Abbruch | Wird die Grenzzeit erreicht, endet der Lauf, Rohscore = 0 | wie bei MISTELS: Zeit über der Grenzzeit gibt keine Punkte (Q11) |
+| Untergrenze | Punkte und Score nicht unter 0 | negative Scores wären für Lernende verwirrend |
+| Anzeige | Spieler sieht die gesammelten Punkte (Rohscore) und den Score im Vergleich zum Experten (Experte = 100) | Punkte sind sofort verständlich; der Score macht Level unterschiedlicher Länge vergleichbar, wie die Normierung bei MISTELS (Q11) |
+
+Beispiel: Der Experte braucht 20 s ohne Kollision, also Grenzzeit 60 s und Rohscore des Experten 40. Eine Anfängerin braucht 35 s und hat 2 Kollisionen mit zusammen 1 s in der Sperrzone. Sie sammelt 60 − 35 = 25 Punkte für die Zeit, verliert 2 · 5 = 10 für die Kollisionen und 1 · 2 = 2 für die Sperrzone. Das ergibt 13 Punkte, der Experte hat 40. Score = 100 · 13 / 40 ≈ 33.
+
+Die Strafwerte sind Annahmen. Im Probelauf mit dem Prototyp prüfen wir, ob Anfänger und Geübte damit deutlich verschiedene Scores bekommen, und passen sie bei Bedarf an.
 
 Die Bewegungsmetriken (Weglänge, Glätte, DTW) fließen zunächst nicht in den Score ein. Sie erscheinen getrennt als Bewegungsprofil im Vergleich zum Experten. Eigene Gewichte könnten wir ohne Validierung nicht begründen.
 
@@ -288,7 +307,7 @@ Wir sammeln Belege für die Gültigkeit unserer Bewertung nach dem Rahmen von Me
 | Zusammenhang mit anderen Variablen | Experten erzielen höhere Scores als Anfänger; Vergleich Maus gegen Controller |
 | Konsequenzen | Score dient nur dem Training, nicht der Bewertung von Personen |
 
-Testkonzept: Anfänger gegen Geübte, Maus gegen Controller, SUS Fragebogen zur Bedienbarkeit (Quelle fehlt noch). Im Projektzeitraum ist eine Pilotstudie mit wenigen Personen realistisch, keine statistisch belastbare Studie.
+Testkonzept: Anfänger gegen Geübte, Maus gegen Controller, SUS Fragebogen zur Bedienbarkeit (Q23). Im Projektzeitraum ist eine Pilotstudie mit wenigen Personen realistisch, keine statistisch belastbare Studie.
 
 ## 11. Datenschutz und Grenzen
 
