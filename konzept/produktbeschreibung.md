@@ -329,9 +329,4 @@ Testkonzept: Anfänger gegen Geübte, Maus gegen Controller, SUS Fragebogen zur 
 
 ## 13. Offene Punkte
 
-1. **PDFs fehlen:** Q01, Q02 und Q21. Die Aussagen dazu beruhen bisher auf unseren Notizen.
-2. **Quellen fehlen noch:** Fitts (Schwierigkeit beim Zielen), Fitts und Posner (Lernphasen), SUS Fragebogen, Datenblatt ATmega328P, Poti Datenblatt.
-3. **Anforderung A4:** am 16.12.2026 auf Soll gesetzt. Den Zielwert für die Tiefengenauigkeit legen wir nach der ersten Messung am Prototyp fest. Der Sensor gibt ganze Millimeter aus (Q18), feiner kann die Auflösung also nicht werden.
-4. **Score:** Grenzzeit und Strafwerte festlegen (Paket 2).
-5. **Expertendaten:** Kontakt zur Uniklinik herstellen, Ethik und Einwilligung klären.
-6. **Mechanik:** Entwurf des Kardangelenks (CAD) mit den Kontakten aus dem Maschinenbau.
+Alle offenen Punkte stehen mit Datum, Zuständigkeit und Status in der Tabelle „Offene Punkte“ in `arbeitslog.md`. So gibt es nur eine Liste, und erledigte Punkte bleiben nachvollziehbar.

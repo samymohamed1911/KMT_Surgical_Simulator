@@ -14,7 +14,7 @@ Jede Sitzung bekommt eine Zeile, die neueste steht unten. Arbeit mit einer KI ve
 | 11.12.2026 | Samy | Paket 3: Quellen für Hardware Anforderungen gesucht (Arbeitsraum am Trokar, Genauigkeit, Abtastrate, Latenz, Sensorvergleich), fünf Paper und zwei Datenblätter ausgewählt | heute Q12 bis Q18 in `quellen/quellen.md`, `ki_chats/20261211_Claude_Opus5.5_Samy_Quellensuche_Hardware_Technik.pdf` |
 | 14.12.2026 | Samy | Quellenliste mit Claude geprüft und bereinigt: sieben Dubletten zusammengeführt, doppelte Nummer Q24 aufgelöst, ohne Lücken neu nummeriert (jetzt Q01 bis Q21), Angaben vereinheitlicht und korrigiert (Q03 Band 171, Q09 DOI, Journal bei Q10 und Q11). Zuordnung alt zu neu siehe unten | `quellen/quellen.md`, gleicher KI Chat wie am 11.12.2026 |
 | 14. bis 15.12.2026 | Samy mit Claude, Entscheidungen im Team | 18 Quell PDFs ausgewertet, Sensorik und Software entschieden (siehe Entscheidungen), Entwurf der Produktbeschreibung für das Statusinterview erstellt. Dabei gefunden: Anforderung A4 (Tiefe ≤ 2 mm) ist durch keine Quelle gedeckt (Q14 misst Linienlängen, nicht die Tiefe; Q18 nennt bis ±20 mm); Quellennummern in `konzept/anforderungen.md` sind seit der Umnummerierung veraltet; Score Vorschlag nach MISTELS (Q11). Offen: Score Details, Level Begründung, A4, Expertendaten | `konzept/produktbeschreibung.md`, `ki_chats/20261214_Claude_Opus5.5_Samy_Produktbeschreibung.pdf` |
-| 16.12.2026 | Samy mit Claude, Entscheidungen im Team | Offene Punkte der Produktbeschreibung entschieden (Score, Level, A4, ein Instrument; siehe Entscheidungen). Anforderungen Paket 3 angepasst (A4, Quellennummern korrigiert), Notiz zu Q14 korrigiert, nicht gewählte Varianten in `verworfen/` eingetragen | `konzept/produktbeschreibung.md`, `konzept/anforderungen.md`, `quellen/quellen.md`, `verworfen/verworfen.md`, gleicher KI Chat |
+| 16.12.2026 | Samy mit Claude, Entscheidungen im Team | Offene Punkte der Produktbeschreibung entschieden (Score, Level, A4, ein Instrument; siehe Entscheidungen). Anforderungen Paket 3 angepasst (A4, Quellennummern korrigiert), Notiz zu Q14 korrigiert, nicht gewählte Varianten in `verworfen/` eingetragen, Tabelle „Offene Punkte“ angelegt | `konzept/produktbeschreibung.md`, `konzept/anforderungen.md`, `quellen/quellen.md`, `verworfen/verworfen.md`, gleicher KI Chat |
 
 ## Entscheidungen
 
@@ -32,6 +32,23 @@ Jede Sitzung bekommt eine Zeile, die neueste steht unten. Arbeit mit einer KI ve
 | 16.12.2026 | 5 Level: Orientierung, Präzision, Sperrzonen, Gefäß folgen, Transfer | steigende Schwierigkeit, Level 5 angelehnt an den Peg Transfer (Q11) | Team | beschlossen, Begründung mit Fitts und Posner durch Paket 1, Quellen fehlen noch |
 | 16.12.2026 | A4 Tiefengenauigkeit von Muss auf Soll, Zielwert nach eigener Messung am Prototyp | keine Quelle deckt 2 mm; Datenblatt nennt bis ±20 mm (Q18); die 0,94 mm aus Q14 gelten nicht für die Tiefe | Team | beschlossen |
 | 16.12.2026 | Nur ein Instrument, als Grenze dokumentiert | Fokus auf den Fulcrum Effekt, Budget unter 50 €; FLS Übungen sind beidhändig (Q11) | Team | beschlossen |
+
+## Offene Punkte
+
+Erledigte Punkte bleiben stehen und bekommen das Datum in „Erledigt am“.
+
+| Nr | Seit | Offener Punkt | Wer | Status | Erledigt am |
+|---|---|---|---|---|---|
+| O1 | 16.12.2026 | KI Chat vom 14. bis 16.12.2026 als PDF in `ki_chats/` ablegen | Samy | offen | |
+| O2 | 14.12.2026 | PDFs zu Q01, Q02 und Q21 beschaffen | Paket 1 | offen | |
+| O3 | 15.12.2026 | Quellen ergänzen: Fitts, Fitts und Posner, SUS Fragebogen, Datenblätter ATmega328P und Poti | alle | offen | |
+| O4 | 16.12.2026 | Level mit Fitts und Posner begründen | Paket 1 | offen | |
+| O5 | 16.12.2026 | Grenzzeit und Strafwerte für den Score festlegen | Paket 2 | offen | |
+| O6 | 16.12.2026 | Zielwert für A4 nach der ersten Messung am Prototyp festlegen | Paket 3 | offen | |
+| O7 | 15.12.2026 | Teileliste erstellen und bestellen | Paket 3 | offen | |
+| O8 | 15.12.2026 | Kardangelenk in CAD entwerfen, mit den Kontakten aus dem Maschinenbau | Paket 3 | offen | |
+| O9 | 15.12.2026 | Expertendaten: Kontakt zur Uniklinik herstellen, Ethik und Einwilligung mit Knüppel klären | alle | offen | |
+| O10 | 16.12.2026 | Status der Entscheidungen vom 03.12.2026 bestätigen | Team | offen | |
 
 ## Umnummerierung der Quellen am 14.12.2026
 
