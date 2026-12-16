@@ -196,7 +196,7 @@ Die Maus bewegt die Spitze direkt, ohne Spiegelung. Optional lässt sich die Spi
 * **Instrumentenspitze:** ein Punkt mit kurzem Schaftstrich.
 * **Tiefenring (Soll):** ein Ring um die Spitze zeigt den Abstand zum „Boden“. Je kleiner der Ring, desto näher ist die Spitze am Boden. Ein Ziel zählt nur, wenn die Spitze den Boden berührt.
 * **Ziele:** grüne Kreise; ihre Größe hängt vom Level ab.
-* **Kritische Strukturen:** rote Bänder (Gefäße) und gelbe Linien (Nerven) als Sperrzonen. Berührt die Spitze eine Sperrzone, zählt das als Kollision: Die Zone blinkt kurz und gibt einen Strafpunkt.
+* **Kritische Strukturen:** rote Bänder (Gefäße) und gelbe Linien (Nerven) als Sperrzonen. Berührt die Spitze eine Sperrzone, zählt das als Kollision: Die Zone blinkt kurz und es gibt 5 Punkte Abzug.
 * **Ghost:** halbtransparente Spitze, die den Expertenlauf zeitgleich nachfährt.
 
 ### 7.4 Level (vom Team beschlossen am 16.12.2026, Begründung mit Fitts und Posner durch Paket 1)
@@ -248,22 +248,22 @@ Score    = 100 · Rohscore / Rohscore des Experten
 
 Ein Lauf auf Expertenniveau ergibt also etwa 100.
 
-**Grenzzeit und Strafwerte (festgelegt von Paket 2 am 16.12.2026, Bestätigung im Team steht aus):**
+**Grenzzeit und Abzüge (festgelegt von Paket 2 am 16.12.2026, Bestätigung im Team steht aus):**
 
 So erklärt: Für jede Sekunde, die man unter der Grenzzeit bleibt, gibt es einen Punkt. Jede Kollision kostet 5 Punkte, jede Sekunde in einer Sperrzone 2 Punkte.
 
 | Größe | Wert | Begründung |
 |---|---|---|
 | Grenzzeit je Level | 3 × Expertenzeit des Levels | MISTELS legt je Übung eine feste Grenzzeit fest (Q11). Wir haben noch keine eigenen Daten, deshalb hängt sie an der Expertenzeit: Auch langsame Anfänger bleiben darunter und bekommen einen Score über 0 |
-| Strafe je Kollision | 5 s | Eine Berührung soll spürbar kosten, ungefähr so viel wie ein kleiner Umweg. Annahme |
-| Strafe für Zeit in der Sperrzone | 2 s je Sekunde Aufenthalt | Wer lange in einem Gefäß bleibt, macht mehr Schaden als bei kurzer Berührung. Annahme |
+| Abzug je Kollision | 5 Punkte | Eine Berührung soll spürbar kosten, ungefähr so viel wie ein kleiner Umweg. Annahme |
+| Abzug für Zeit in der Sperrzone | 2 Punkte je Sekunde Aufenthalt | Wer lange in einem Gefäß bleibt, macht mehr Schaden als bei kurzer Berührung. Annahme |
 | Abbruch | Wird die Grenzzeit erreicht, endet der Lauf, Rohscore = 0 | wie bei MISTELS: Zeit über der Grenzzeit gibt keine Punkte (Q11) |
 | Untergrenze | Punkte und Score nicht unter 0 | negative Scores wären für Lernende verwirrend |
 | Anzeige | Spieler sieht die gesammelten Punkte (Rohscore) und den Score im Vergleich zum Experten (Experte = 100) | Punkte sind sofort verständlich; der Score macht Level unterschiedlicher Länge vergleichbar, wie die Normierung bei MISTELS (Q11) |
 
 Beispiel: Der Experte braucht 20 s ohne Kollision, also Grenzzeit 60 s und Rohscore des Experten 40. Eine Anfängerin braucht 35 s und hat 2 Kollisionen mit zusammen 1 s in der Sperrzone. Sie sammelt 60 − 35 = 25 Punkte für die Zeit, verliert 2 · 5 = 10 für die Kollisionen und 1 · 2 = 2 für die Sperrzone. Das ergibt 13 Punkte, der Experte hat 40. Score = 100 · 13 / 40 ≈ 33.
 
-Die Strafwerte sind Annahmen. Im Probelauf mit dem Prototyp prüfen wir, ob Anfänger und Geübte damit deutlich verschiedene Scores bekommen, und passen sie bei Bedarf an.
+Die Abzüge sind Annahmen. Im Probelauf mit dem Prototyp prüfen wir, ob Anfänger und Geübte damit deutlich verschiedene Scores bekommen, und passen sie bei Bedarf an.
 
 Die Bewegungsmetriken (Weglänge, Glätte, DTW) fließen zunächst nicht in den Score ein. Sie erscheinen getrennt als Bewegungsprofil im Vergleich zum Experten. Eigene Gewichte könnten wir ohne Validierung nicht begründen.
 
