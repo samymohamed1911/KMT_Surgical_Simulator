@@ -25,6 +25,7 @@ Jede Sitzung bekommt eine Zeile, die neueste steht unten. Arbeit mit einer KI ve
 | 16.12.2026 | Saif mit Claude | O5 Abzüge als Punkte formuliert; O9 verworfen: Expertendaten aus der Uniklinik gestrichen, Referenz durch geübtes Teammitglied | `konzept/produktbeschreibung.md`, `verworfen/verworfen.md` |
 | 16.12.2026 | Saif mit Claude | Vier Skizzen erstellt: Aufbau des Controllers, Systemübersicht, Spielbildschirm, Level | `konzept/skizzen/` |
 | 16.12.2026 | Mariam mit Claude | Quellennummern in Paket 1 an die Umnummerierung angepasst; Q01 und Q02 als PDF abgelegt (O2); Level Begründung in Produktbeschreibung 7.4 geprüft und überarbeitet (O4); KI Chats abgelegt (gekürzt um private Teile wie Login und VPN Einrichtung) | `quellen/pdfs/`, `konzept/produktbeschreibung.md`, `ki_chats/20261216_Claude_Opus5.5_Mariam_Paket1_Review.pdf` |
+| 16.12.2026 | Mariam mit Claude | Produktbeschreibung aus Sicht Paket 1 geprüft: Quellenbereich korrigiert, Aussage zu Trainingsboxen berichtigt, Fulcrum Effekt und Komplikationen belegt (Q01, Q02), Feedback und Grenzen ergänzt, 7.4 präzisiert | `konzept/produktbeschreibung.md` |
 
 ## Entscheidungen
 
@@ -53,7 +54,7 @@ Erledigte Punkte bleiben stehen und bekommen das Datum in „Erledigt am“.
 | O1 | 16.12.2026 | KI Chat vom 14. bis 16.12.2026 als PDF in `ki_chats/` ablegen | Samy | offen | |
 | O2 | 14.12.2026 | PDFs zu Q01, Q02 und Q21 beschaffen | Paket 1 | teilweise: Q01 und Q02 abgelegt, Q21 offen | |
 | O3 | 15.12.2026 | Quellen ergänzen: Fitts, Fitts und Posner, SUS Fragebogen, Datenblätter ATmega328P und Poti | alle | erledigt: Q22 bis Q26, Poti Datenblatt stellvertretend bis das gekaufte Poti feststeht | 16.12.2026 |
-| O4 | 16.12.2026 | Level mit Fitts und Posner begründen | Paket 1 | erledigt: Begründung in Produktbeschreibung 7.4 geprüft und überarbeitet (Q01, Q02, Q11, Q22, Q24) | 16.12.2026 |
+| O4 | 16.12.2026 | Level mit Fitts und Posner begründen | Paket 1 | erledigt: Begründung in Produktbeschreibung 7.4 geprüft und überarbeitet(Q01, Q02, Q11); Q22 und Q24 noch nicht im Volltext geprüft | 16.12.2026 |
 | O5 | 16.12.2026 | Grenzzeit und Strafwerte für den Score festlegen | Paket 2 | von Saif festgelegt (Produktbeschreibung 8.3): Grenzzeit 3 × Expertenzeit, 1 Punkt je Sekunde darunter, −5 Punkte je Kollision, −2 Punkte je Sekunde in der Sperrzone, Stopp bei der Grenzzeit, Anzeige als Punkte und als Score (Experte = 100); Bestätigung im Team steht aus | |
 | O6 | 16.12.2026 | Zielwert für A4 nach der ersten Messung am Prototyp festlegen | Paket 3 | offen | |
 | O7 | 15.12.2026 | Teileliste erstellen und bestellen | Paket 3 | Teileliste erstellt (`konzept/teileliste.md`), Bestellung offen | |
