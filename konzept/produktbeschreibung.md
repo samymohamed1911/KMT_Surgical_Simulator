@@ -4,7 +4,7 @@ Stand 16.12.2026, für das Statusinterview am 18.12.2026. Erstellt von Samy mit 
 
 So ist das Dokument zu lesen:
 
-* **Q01 bis Q21** verweisen auf `quellen/quellen.md`.
+* **Q01 bis Q26** verweisen auf `quellen/quellen.md`.
 * **Annahme** bedeutet: unsere eigene Festlegung oder Herleitung, kein Literaturwert.
 * **Einstufung** der Umsetzbarkeit: realistisch, mühsam oder sehr schwierig (Übersicht in Abschnitt 12).
 
@@ -16,9 +16,9 @@ Wir bauen ein Trainingsspiel für angehende Chirurginnen und Chirurgen, die die 
 
 Bei der Laparoskopie arbeitet die Chirurgin durch kleine Schnitte in der Bauchdecke. Die Instrumente laufen durch eine Hülse, den Trokar, und die Chirurgin sieht nur ein 2D Kamerabild auf dem Monitor (Q13).
 
-Der Trokar wirkt wie der Drehpunkt einer Wippe. Bewegt man die Hand nach links, wandert die Instrumentenspitze im Bauch nach rechts. Je tiefer das Instrument steckt, desto weiter bewegt sich die Spitze. Diese Umkehr heißt **Fulcrum Effekt**. Zusammen mit der Skalierung gehört sie zu den Hauptgründen für die lange Lernkurve (Q01, Q14).
+Der Trokar wirkt wie der Drehpunkt einer Wippe. Bewegt man die Hand nach links, wandert die Instrumentenspitze im Bauch nach rechts. Je tiefer das Instrument steckt, desto weiter bewegt sich die Spitze. Diese Umkehr heißt **Fulcrum Effekt**. Sie gilt als größtes Einzelproblem beim Erlernen der Laparoskopie, noch vor der fehlenden Tiefenwahrnehmung, und lässt sich nicht durch Aufmerksamkeit ausgleichen, sondern nur durch lange Übung automatisieren (Q01, Q02). Zusammen mit der Skalierung gehört sie zu den Hauptgründen für die lange Lernkurve (Q01, Q14).
 
-Diese Grundfertigkeit sollte man üben, bevor man am Patienten arbeitet. Dafür wurden Trainingsprogramme wie FLS mit Übungen in Trainingsboxen entwickelt (Q10, Q11). Einfache Boxen zeigen aber nur ein Kamerabild und messen nichts. Virtuelle Simulatoren messen viel, sind aber teuer (Q08: etwa 1.000 bis über 50.000 Euro; Q14).
+Diese Grundfertigkeit sollte man üben, bevor man am Patienten arbeitet: Komplikationen treten am häufigsten bei den ersten 10 Eingriffen auf (Q01). Dafür wurden Trainingsprogramme wie FLS mit Übungen in Trainingsboxen entwickelt (Q10, Q11). Einfache Boxen zeigen aber nur ein Kamerabild und messen nichts automatisch; die Bewertung braucht eine Aufsichtsperson (Q11). Virtuelle Simulatoren messen viel, sind aber teuer (Q08: etwa 1.000 bis über 50.000 Euro; Q14).
 
 **Unsere Lücke:** ein günstiges Gerät (unter 50 €), das die echte Handbewegung am Drehpunkt verlangt, die Leistung objektiv misst und daraus Feedback macht.
 
@@ -211,7 +211,7 @@ Die Maus bewegt die Spitze direkt, ohne Spiegelung. Optional lässt sich die Spi
 | 4 Gefäß folgen | einem Pfad durch einen Korridor folgen, ohne die Wand zu berühren | ruhige, glatte Führung | schmaler Korridor, Kurven |
 | 5 Transfer | Objekte greifen und an Hindernissen vorbei ablegen, angelehnt an den Peg Transfer aus FLS (Q11) | Ablauf aus mehreren Schritten | Hindernisse; optional wechselnde Bildspiegelung (Q02) |
 
-**Begründung der Reihenfolge (geprüft durch Paket 1 am 16.12.2026):** Motorisches Lernen verläuft in drei Phasen: kognitiv, assoziativ, autonom (Q24). Level 1 dient der kognitiven Phase: Die Nutzer lernen die Bewegungsumkehr am Drehpunkt in beiden Achsen kennen (Q01, Q02). Level 2 bis 4 sollen die Bewegung in der assoziativen Phase präzisieren; Level 2 steigt nach dem Fitts Gesetz an, da eine Zielbewegung schwerer wird, wenn das Ziel kleiner und weiter weg ist (Q22); Level 3 und 4 sind eigene Festlegungen (Annahme). Level 5 kombiniert mehrere Schritte und prüft, ob die Bewegung bereits automatisiert ist (Annahme); echte Automatisierung an den Fulcrum Effekt braucht allerdings lange Übung (Q02). Ein Level gilt als bestanden, wenn ein Zielniveau erreicht ist, nicht nach fester Übungszeit (Q11). Ein zufälliger Wechsel zwischen normalem und gespiegeltem Bild ist in allen Levels optional; der Abschlusstest findet im Normalmodus statt (Q02).
+**Begründung der Reihenfolge (geprüft durch Paket 1 am 16.12.2026; Q22 und Q24 noch nicht im Volltext geprüft):** Motorisches Lernen verläuft in drei Phasen: kognitiv, assoziativ, autonom (Q24). Level 1 dient der kognitiven Phase: Die Nutzer lernen die Bewegungsumkehr am Drehpunkt in beiden Achsen kennen (Q01, Q02). Level 2 bis 4 sollen die Bewegung in der assoziativen Phase präzisieren; Level 2 steigt nach dem Fitts-Gesetz an, da eine Zielbewegung schwerer wird, wenn das Ziel kleiner und weiter weg ist (Q22); Level 3 und 4 sind eigene Festlegungen (Annahme). Level 5 kombiniert mehrere Schritte und prüft, ob die Bewegung bereits automatisiert ist (Annahme); echte Automatisierung an den Fulcrum-Effekt braucht allerdings lange Übung (Q01, Q02). Ein Level gilt als bestanden, wenn ein Zielniveau erreicht ist, nicht nach fester Übungszeit (Q11, Diskussion). Ein zufälliger Wechsel zwischen normalem und gespiegeltem Bild ist in allen Levels optional; der Abschlusstest findet im Normalmodus statt (Q02). Da die Trainingsleistung im Wechselmodus schlechter ist (Q02), zählt für den Level-Aufstieg nur der Test im Normalmodus (Annahme, im Team bestätigen). Level 5 ist nur an den Peg Transfer angelehnt: Mit einem Instrument fehlt die Übergabe zwischen den Händen (Q11), siehe Grenzen.
 
 Ohne Taster gilt ein Objekt als gegriffen, wenn die Spitze 0,5 s darauf verweilt (Annahme).
 
@@ -274,7 +274,7 @@ Die Bewegungsmetriken (Weglänge, Glätte, DTW) fließen zunächst nicht in den 
 | Zeitpunkt | Was die Nutzerin sieht | Begründung |
 |---|---|---|
 | während des Laufs | nur das Nötigste: Kollision blinkt, Zeit läuft; Ghost optional | Rückmeldung bei jedem Schritt kann abhängig machen (Guidance Hypothese, Q21, PDF fehlt noch) |
-| nach dem Lauf | Score, Balken je Metrik im Vergleich zum Experten, ein konkreter Tipp zur größten Schwäche | zusammenfassendes Feedback nach der Übung (Q21) |
+| nach dem Lauf | Score, Balken je Metrik im Vergleich zum Experten, ein konkreter Tipp zur größten Schwäche | zusammenfassendes Feedback nach der Übung (Q21); Tipp in Alltagssprache, weil reine Bewegungswerte wie Weglänge für Lernende schwer verständlich sind (Q11, Diskussion) |
 | Fehlerkarte | Spielfeld mit allen Kollisionsorten; der eigene Pfad ist nach Abweichung zum Ghost eingefärbt | zeigt, wo genau Fehler passieren |
 | Replay | eigener Lauf und Ghost gleichzeitig, mit Pause und Zeitleiste | Unterschiede werden sichtbar |
 
@@ -327,6 +327,7 @@ Testkonzept: Anfänger gegen Geübte, Maus gegen Controller, SUS Fragebogen zur 
 4. Die Tiefenmessung ist ungenauer als die Winkelmessung (Q18).
 5. Bewegungsanalyse ersetzt keine Beurteilung durch Ausbilder (Q08).
 6. Die Referenz ist ein geübter Laie, kein Chirurg. Der Score misst den Abstand zu diesem Laien, nicht zu echtem Expertenniveau.
+7. Die Belege für den Trainingsmodus mit wechselndem Bild stammen aus einer kleinen Studie mit 32 Laien und einer einfachen Schneideaufgabe in einer echten Trainingsbox (Q02). Ob der Effekt auf unseren virtuellen Simulator übertragbar ist, ist nicht belegt.
 
 ## 12. Umsetzbarkeit nach den Quellen
 
