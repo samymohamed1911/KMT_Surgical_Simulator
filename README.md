@@ -24,9 +24,11 @@ Während der Übung zeichnet die Software die Bewegung des Instruments auf. Dana
 | Datum | Was |
 |---|---|
 | 13.11.2026 | Themenvergabe, Thema 2 zugeteilt |
+| 16.12.2026 | Abgabe der Dokumentation für das Statusinterview (Mail oder eLearning) |
 | 18.12.2026 | Statusinterview (Stand, Plan, Doku) |
-| offen | Abgabe der finalen Unterlagen im eLearning |
-| offen | Abschlussinterview |
+| 15.01.2027 | Konsultation im Seminarraum (optional) |
+| 20.01.2027 | Abgabe der finalen Dokumentation im eLearning |
+| 22.01. und 29.01.2027 | Abschlussinterviews |
 
 ## Ordnerstruktur
 
