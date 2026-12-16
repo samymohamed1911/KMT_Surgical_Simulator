@@ -10,8 +10,11 @@ Jede Sitzung bekommt eine Zeile, die neueste steht unten. Arbeit mit einer KI ve
 | 03.12.2026 | Samy | Aufgabenstellung mit KI analysiert, Zeitplan bis zum Statusinterview und Doku Struktur geplant | `ki_chats/20261203_Claude_Opus5.5_Samy_Aufgabenanalyse_und_Rechercheplan.pdf` |
 | 03.12.2026 | Samy | Projektidee erarbeitet: Laparoskopie Controller und Ghost Modus (siehe Entscheidungen) | gleicher Chat |
 | 04.12.2026 | Samy | Rechercheplan für drei Personen erstellt, neun Einstiegsquellen gesammelt, Repository angelegt | Rechercheplan (Claude Doc, Link im README), `quellen/quellen.md` |
+| 10.12.2026 | alle | Spielkonzept im Team festgelegt (siehe Entscheidungen) | |
 | 11.12.2026 | Samy | Paket 3: Quellen für Hardware Anforderungen gesucht (Arbeitsraum am Trokar, Genauigkeit, Abtastrate, Latenz, Sensorvergleich), fünf Paper und zwei Datenblätter ausgewählt | heute Q12 bis Q18 in `quellen/quellen.md`, `ki_chats/20261211_Claude_Opus5.5_Samy_Quellensuche_Hardware_Technik.pdf` |
 | 14.12.2026 | Samy | Quellenliste mit Claude geprüft und bereinigt: sieben Dubletten zusammengeführt, doppelte Nummer Q24 aufgelöst, ohne Lücken neu nummeriert (jetzt Q01 bis Q21), Angaben vereinheitlicht und korrigiert (Q03 Band 171, Q09 DOI, Journal bei Q10 und Q11). Zuordnung alt zu neu siehe unten | `quellen/quellen.md`, gleicher KI Chat wie am 11.12.2026 |
+| 14. bis 15.12.2026 | Samy mit Claude, Entscheidungen im Team | 18 Quell PDFs ausgewertet, Sensorik und Software entschieden (siehe Entscheidungen), Entwurf der Produktbeschreibung für das Statusinterview erstellt. Dabei gefunden: Anforderung A4 (Tiefe ≤ 2 mm) ist durch keine Quelle gedeckt (Q14 misst Linienlängen, nicht die Tiefe; Q18 nennt bis ±20 mm); Quellennummern in `konzept/anforderungen.md` sind seit der Umnummerierung veraltet; Score Vorschlag nach MISTELS (Q11). Offen: Score Details, Level Begründung, A4, Expertendaten | `konzept/produktbeschreibung.md`, `ki_chats/20261214_Claude_Opus5.5_Samy_Produktbeschreibung.pdf` |
+| 16.12.2026 | Samy mit Claude, Entscheidungen im Team | Offene Punkte der Produktbeschreibung entschieden (Score, Level, A4, ein Instrument; siehe Entscheidungen). Anforderungen Paket 3 angepasst (A4, Quellennummern korrigiert), Notiz zu Q14 korrigiert, nicht gewählte Varianten in `verworfen/` eingetragen, Tabelle „Offene Punkte“ angelegt | `konzept/produktbeschreibung.md`, `konzept/anforderungen.md`, `quellen/quellen.md`, `verworfen/verworfen.md`, gleicher KI Chat |
 
 ## Entscheidungen
 
@@ -20,11 +23,38 @@ Jede Sitzung bekommt eine Zeile, die neueste steht unten. Arbeit mit einer KI ve
 | 03.12.2026 | Steuerung über einen selbstgebauten Laparoskopie Controller statt Maus und Tastatur | Ein Trainingsgerät soll dieselben Bewegungen verlangen wie der echte Eingriff. Der Maus fehlen der Drehpunkt am Trokar und die spiegelverkehrte Bewegung (Fulcrum Effekt). | Samy | vom Team zu bestätigen |
 | 03.12.2026 | Ghost Modus als Teil des Feedbacks | Lernende sehen direkt, wo und wie sie von einem Referenzlauf abweichen, statt nur einen Score zu bekommen. | Samy | vom Team zu bestätigen |
 | 03.12.2026 | Maus bleibt als Vergleich und Plan B | Der Vergleich Maus gegen Controller wird ein Testpunkt; außerdem Absicherung, falls die Hardware ausfällt. | Samy | vom Team zu bestätigen |
+| 10.12.2026 | Spielkonzept: Trokar an einer Box, Ziele und Hindernisse als kritische Strukturen, Score auf Basis der Expertenzeit, Training der invertierten Bewegung, voraussichtlich 5 Level | Das Spiel soll genau die Fertigkeit trainieren, die den Einstieg in die Laparoskopie erschwert: die spiegelverkehrte Bewegung am Drehpunkt (Fulcrum Effekt) | Team | beschlossen |
 | 14.12.2026 | Quellenliste bereinigt und ohne Lücken neu nummeriert | Dubletten und eine doppelte Nummer hätten zu falschen Verweisen geführt. Neu nummeriert wurde jetzt, weil noch keine PDFs abgelegt waren und die Anforderungen ohnehin neu erarbeitet werden. | Samy | umgesetzt, Team informieren |
+| 15.12.2026 | Freiheitsgrade: zwei Kippwinkel Muss, Einschubtiefe Soll, Greifen per Taster Kann, Rotation um die Schaftachse vorerst nicht | Für die Position der Spitze im 2D Spiel reichen die Winkel; die Tiefe bringt die Skalierung (Q14); die Rotation ist in 2D kaum sichtbar | Team | beschlossen |
+| 15.12.2026 | Sensorik Variante B: zwei Potentiometer im Kardangelenk für die Kippwinkel, VL53L1X für die Tiefe | Winkel absolut und ohne Drift, so gebaut beim ADEPT (Q08); eine IMU driftet und braucht Sensorfusion (Q15, Q17); die Mechanik ist mühsam, aber mit 3D Drucker und Werkstatt lösbar | Team | beschlossen |
+| 15.12.2026 | Software in Python mit Pygame | Claude Code kann reinen Code selbst schreiben, starten und testen; Spiel, Aufzeichnung und Auswertung laufen in einer Sprache; Unity und Godot sind stark auf ihren Editor ausgerichtet | Team | beschlossen |
+| 16.12.2026 | Score nach dem MISTELS Prinzip: 100 · (Grenzzeit − eigene Zeit − Strafpunkte) / Wert des Experten; Weglänge, Glätte und DTW getrennt als Bewegungsprofil | validiertes Verfahren aus FLS (Q11); eigene Gewichte wären nicht begründbar; Grenzzeit und Strafwerte legt Paket 2 fest | Team | beschlossen |
+| 16.12.2026 | 5 Level: Orientierung, Präzision, Sperrzonen, Gefäß folgen, Transfer | steigende Schwierigkeit, Level 5 angelehnt an den Peg Transfer (Q11) | Team | beschlossen, Begründung mit Fitts und Posner durch Paket 1, Quellen fehlen noch |
+| 16.12.2026 | A4 Tiefengenauigkeit von Muss auf Soll, Zielwert nach eigener Messung am Prototyp | keine Quelle deckt 2 mm; Datenblatt nennt bis ±20 mm (Q18); die 0,94 mm aus Q14 gelten nicht für die Tiefe | Team | beschlossen |
+| 16.12.2026 | Nur ein Instrument, als Grenze dokumentiert | Fokus auf den Fulcrum Effekt, Budget unter 50 €; FLS Übungen sind beidhändig (Q11) | Team | beschlossen |
+
+## Offene Punkte
+
+Erledigte Punkte bleiben stehen und bekommen das Datum in „Erledigt am“.
+
+| Nr | Seit | Offener Punkt | Wer | Status | Erledigt am |
+|---|---|---|---|---|---|
+| O1 | 16.12.2026 | KI Chat vom 14. bis 16.12.2026 als PDF in `ki_chats/` ablegen | Samy | offen | |
+| O2 | 14.12.2026 | PDFs zu Q01, Q02 und Q21 beschaffen | Paket 1 | offen | |
+| O3 | 15.12.2026 | Quellen ergänzen: Fitts, Fitts und Posner, SUS Fragebogen, Datenblätter ATmega328P und Poti | alle | offen | |
+| O4 | 16.12.2026 | Level mit Fitts und Posner begründen | Paket 1 | offen | |
+| O5 | 16.12.2026 | Grenzzeit und Strafwerte für den Score festlegen | Paket 2 | offen | |
+| O6 | 16.12.2026 | Zielwert für A4 nach der ersten Messung am Prototyp festlegen | Paket 3 | offen | |
+| O7 | 15.12.2026 | Teileliste erstellen und bestellen | Paket 3 | offen | |
+| O8 | 15.12.2026 | Kardangelenk in CAD entwerfen, mit den Kontakten aus dem Maschinenbau | Paket 3 | offen | |
+| O9 | 15.12.2026 | Expertendaten: Kontakt zur Uniklinik herstellen, Ethik und Einwilligung mit Knüppel klären | alle | offen | |
+| O10 | 16.12.2026 | Status der Entscheidungen vom 03.12.2026 bestätigen | Team | offen | |
 
 ## Umnummerierung der Quellen am 14.12.2026
 
 KI Chats und Notizen vor diesem Datum verwenden noch die alten Nummern.
+
+Hinweis: `konzept/anforderungen.md` nutzte noch die Nummern aus dem KI Chat vom 11.12.2026 (dort Q10 bis Q16 für die heutigen Q12 bis Q18). Am 16.12.2026 korrigiert.
 
 | Alte Nummer | Neue Nummer | Quelle |
 |---|---|---|
