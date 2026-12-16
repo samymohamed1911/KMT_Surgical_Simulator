@@ -1,0 +1,74 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1080" height="640" viewBox="0 0 1080 640" font-family="DejaVu Sans, Arial, sans-serif" font-size="14">
+  <defs>
+    <marker id="pf" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#c0392b"/></marker>
+    <marker id="pg" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#555"/></marker>
+  </defs>
+  <rect width="1080" height="640" fill="#ffffff"/>
+  <text x="30" y="36" font-size="20" font-weight="bold">Skizze 1: Aufbau des Controllers (Seitenansicht, schematisch)</text>
+  <text x="30" y="60" fill="#555" font-size="12">Maße sind Annahmen aus der Produktbeschreibung 6.3, nicht maßstäblich</text>
+
+  <g transform="translate(0,20)"><!-- Box -->
+  <rect x="140" y="300" width="460" height="250" fill="#f3ead8" stroke="#8a6d3b" stroke-width="3"/>
+  <text x="150" y="540" fill="#8a6d3b">Box = „Bauch“, undurchsichtig, ca. 40 × 30 × 25 cm</text>
+  <text x="150" y="522" fill="#8a6d3b">Boden = Arbeitsfläche im Spiel</text>
+
+  <!-- gimbal at lid -->
+  <circle cx="370" cy="300" r="26" fill="#d6e4f0" stroke="#2c5d8a" stroke-width="3"/>
+  <circle cx="370" cy="300" r="14" fill="#ffffff" stroke="#2c5d8a" stroke-width="2"/>
+
+  <!-- rod: tilted, handle up-right, tip down-left -->
+  <line x1="470" y1="110" x2="290" y2="460" stroke="#7f8c8d" stroke-width="10" stroke-linecap="round"/>
+  <!-- handle -->
+  <line x1="470" y1="110" x2="500" y2="52" stroke="#34495e" stroke-width="22" stroke-linecap="round"/>
+  <!-- reflector disc perpendicular to rod -->
+  <line x1="408" y1="210" x2="458" y2="236" stroke="#16a085" stroke-width="7" stroke-linecap="round"/>
+  <!-- ToF sensor on gimbal top, looking up along rod -->
+  <rect x="386" y="262" width="26" height="16" fill="#16a085" stroke="#0e6655" stroke-width="2" transform="rotate(27 399 270)"/>
+  <line x1="404" y1="258" x2="426" y2="230" stroke="#16a085" stroke-width="2" stroke-dasharray="4 4"/>
+  <!-- tip -->
+  <circle cx="290" cy="460" r="7" fill="#c0392b"/>
+
+  <!-- potentiometers -->
+  <circle cx="330" cy="300" r="9" fill="#f39c12" stroke="#a35f00" stroke-width="2"/>
+  <circle cx="410" cy="300" r="9" fill="#f39c12" stroke="#a35f00" stroke-width="2"/>
+
+  <!-- labels -->
+  <g fill="#222">
+    <line x1="515" y1="58" x2="640" y2="58" stroke="#555" marker-end="url(#pg)"/>
+    <text x="648" y="54">Griff (Hand)</text>
+    <text x="648" y="72" fill="#555">Taster zum Greifen (Kann)</text>
+
+    <line x1="460" y1="222" x2="640" y2="150" stroke="#555" marker-end="url(#pg)"/>
+    <text x="648" y="146">Reflektorscheibe am Stab</text>
+    <text x="648" y="164" fill="#555">3D Druck, Zielfläche für den ToF Sensor</text>
+
+    <line x1="420" y1="262" x2="640" y2="226" stroke="#555" marker-end="url(#pg)"/>
+    <text x="648" y="222">VL53L1X (ToF Sensor)</text>
+    <text x="648" y="240" fill="#555">misst den Abstand zur Scheibe = Einschubtiefe</text>
+    <text x="648" y="258" fill="#555">mindestens 4 cm Abstand (Q18)</text>
+
+    <line x1="398" y1="300" x2="640" y2="310" stroke="#555" marker-end="url(#pg)"/>
+    <text x="648" y="306">Kardangelenk im Deckel = Trokar</text>
+    <text x="648" y="324" fill="#555">Drehpunkt, 2 Achsen in Kugellagern</text>
+
+    <line x1="418" y1="306" x2="640" y2="368" stroke="#555" marker-end="url(#pg)"/>
+    <text x="648" y="364">2 Potentiometer B10K</text>
+    <text x="648" y="382" fill="#555">je Achse eins: Kippwinkel α und β</text>
+
+    <line x1="330" y1="400" x2="640" y2="430" stroke="#555" marker-end="url(#pg)"/>
+    <text x="648" y="426">Stab (Instrument), Ø 5 bis 10 mm</text>
+    <text x="648" y="444" fill="#555">d = Länge unterhalb des Drehpunkts</text>
+
+    <line x1="296" y1="466" x2="640" y2="490" stroke="#555" marker-end="url(#pg)"/>
+    <text x="648" y="486">Instrumentenspitze</text>
+    <text x="648" y="504" fill="#555">wird im Spiel als Punkt gezeigt</text>
+  </g>
+
+  <!-- fulcrum arrows -->
+  <path d="M 530 100 L 610 100" stroke="#c0392b" stroke-width="3" fill="none" marker-end="url(#pf)"/>
+  <text x="530" y="92" fill="#c0392b" font-weight="bold">Hand nach rechts</text>
+  <path d="M 300 490 L 200 490" stroke="#c0392b" stroke-width="3" fill="none" marker-end="url(#pf)"/>
+  <text x="168" y="482" fill="#c0392b" font-weight="bold">Spitze nach links</text>
+  </g><text x="30" y="615" fill="#c0392b">Fulcrum Effekt: Am Drehpunkt kehrt sich die Bewegung um (x = −d · sin α, Produktbeschreibung 6.6).</text>
+  <text x="30" y="633" fill="#555">Der Arduino Nano sitzt außen an der Box und ist per USB mit dem PC verbunden (Skizze 2).</text>
+</svg>

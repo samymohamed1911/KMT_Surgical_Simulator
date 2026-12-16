@@ -19,6 +19,7 @@ Jede Sitzung bekommt eine Zeile, die neueste steht unten. Arbeit mit einer KI ve
 | 16.12.2026 | Saif mit Claude | Offener Punkt O3 teilweise: Fitts 1954 (Q22) und SUS nach Brooke 1996 (Q23) als Quellen ergänzt. Sie ersetzen die kurz zuvor eingetragenen Q22 (Derossis 1998) und Q23 (Winter 2009). Fitts und Posner 1967 und die Datenblätter ATmega328P und Poti waren kurz als Q23 bis Q26 eingetragen und wurden wieder entfernt, sie bleiben in O3 offen | Q22 und Q23 in `quellen/quellen.md` |
 | 16.12.2026 | Saif mit Claude | Offene Punkte bearbeitet: Vorschlag für Grenzzeit und Strafwerte (O5), Teileliste (O7), Quellenverweise Q22 (Fitts, Level 2) und Q23 (SUS) in der Produktbeschreibung nachgetragen. Auf Saifs Entscheidung O3 abgeschlossen: Fitts und Posner 1967 (Q24), Datenblätter ATmega328P (Q25) und Poti (Q26) wieder ergänzt; Entwurf der Level Begründung (O4) | `konzept/produktbeschreibung.md`, `konzept/teileliste.md`, `quellen/quellen.md` |
 | 16.12.2026 | Saif mit Claude | O5 Abzüge als Punkte formuliert; O9 verworfen: Expertendaten aus der Uniklinik gestrichen, Referenz durch geübtes Teammitglied | `konzept/produktbeschreibung.md`, `verworfen/verworfen.md` |
+| 16.12.2026 | Saif mit Claude | Vier Skizzen erstellt: Aufbau des Controllers, Systemübersicht, Spielbildschirm, Level | `konzept/skizzen/` |
 
 ## Entscheidungen
 
