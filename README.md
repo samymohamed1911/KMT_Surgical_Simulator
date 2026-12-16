@@ -9,7 +9,7 @@ Thema 2: Surgical Training Simulator.
 |---|---|---|
 | Samy | 3 | samy.mohamed@st.ovgu.de |
 | Saif | 2 | saif.mansour@st.ovgu.de |
-| Mariam | 1 | |
+| Mariam | 1 | mariam.nasr@st.ovgu.de |
 
 Pakete: 1 Medizin und Lernen, 2 Bewertung und Algorithmen, 3 Hardware und Technik. Anforderungen, Validierung, Tests und Grenzen bearbeiten alle gemeinsam.
 
@@ -64,3 +64,4 @@ Während der Übung zeichnet die Software die Bewegung des Instruments auf. Dana
 |---|---|---|---|
 | Claude (claude.ai) | Claude Opus 5.5 | Aufgabenanalyse, Zeitplan, Rechercheplan, Projektidee, Repository Struktur | Samy |
 | Claude (claude.ai) | Claude Opus 5.5 | Paket 2 (Metriken, Ghost, Feedback), Quellensuche, offene Punkte, Score Regel, Skizzen | Saif |
+| Claude (claude.ai) | Claude Opus 5.5 | Paket 1 (Medizin und Lernen): Quellenbeschaffung und -auswertung, Ausarbeitung, Recherche, Interviewvorbereitung | Mariam |
