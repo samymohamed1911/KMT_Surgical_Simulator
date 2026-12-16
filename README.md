@@ -8,7 +8,7 @@ Thema 2: Surgical Training Simulator.
 | Name | Paket | Kontakt |
 |---|---|---|
 | Samy | 3 | samy.mohamed@st.ovgu.de |
-| Saif | 2 | |
+| Saif | 2 | saif.mansour@st.ovgu.de |
 | Mariam | 1 | |
 
 Pakete: 1 Medizin und Lernen, 2 Bewertung und Algorithmen, 3 Hardware und Technik. Anforderungen, Validierung, Tests und Grenzen bearbeiten alle gemeinsam.
