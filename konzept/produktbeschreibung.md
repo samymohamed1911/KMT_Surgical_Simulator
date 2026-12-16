@@ -45,6 +45,8 @@ Diese Grundfertigkeit sollte man üben, bevor man am Patienten arbeitet. Dafür 
 
 ## 5. Das System im Überblick
 
+Skizzen zu Controller, Signalweg, Spielbildschirm und Leveln: `konzept/skizzen/`.
+
 ```mermaid
 flowchart LR
     H["Hand am Griff"] ==> S["Stab im Kardangelenk"]

@@ -1,0 +1,36 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1080" height="560" viewBox="0 0 1080 560" font-family="DejaVu Sans, Arial, sans-serif" font-size="14">
+<defs><marker id="a" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0,0 L10,5 L0,10 z" fill="#555"/></marker></defs>
+<rect width="1080" height="560" fill="#fff"/>
+<text x="30" y="36" font-size="20" font-weight="bold">Skizze 2: Systemübersicht, vom Griff bis zum Feedback</text>
+<text x="30" y="58" fill="#555" font-size="12">nach Produktbeschreibung Abschnitt 5 und 6.5</text>
+<text x="120" y="92" text-anchor="middle" fill="#2c5d8a" font-weight="bold">Controller</text>
+<text x="375" y="92" text-anchor="middle" fill="#1e7e45" font-weight="bold">Mikrocontroller</text>
+<text x="640" y="92" text-anchor="middle" fill="#b36b00" font-weight="bold">PC (Python, Pygame)</text>
+<text x="910" y="92" text-anchor="middle" fill="#6c3483" font-weight="bold">Auswertung</text>
+<rect x="30" y="110" width="180" height="60" rx="10" fill="#e8f1fa" stroke="#2c5d8a" stroke-width="2"/><text x="120.0" y="136.0" text-anchor="middle" font-weight="bold">Stab im Gelenk</text><text x="120.0" y="154.0" text-anchor="middle" fill="#444" font-size="12">Hand bewegt den Griff</text>
+<rect x="30" y="200" width="180" height="60" rx="10" fill="#e8f1fa" stroke="#2c5d8a" stroke-width="2"/><text x="120.0" y="226.0" text-anchor="middle" font-weight="bold">2 Potentiometer</text><text x="120.0" y="244.0" text-anchor="middle" fill="#444" font-size="12">Kippwinkel α, β</text>
+<rect x="30" y="290" width="180" height="60" rx="10" fill="#e8f1fa" stroke="#2c5d8a" stroke-width="2"/><text x="120.0" y="316.0" text-anchor="middle" font-weight="bold">VL53L1X</text><text x="120.0" y="334.0" text-anchor="middle" fill="#444" font-size="12">Einschubtiefe, max. 50 Hz</text>
+<rect x="30" y="380" width="180" height="60" rx="10" fill="#e8f1fa" stroke="#2c5d8a" stroke-width="2"/><text x="120.0" y="406.0" text-anchor="middle" font-weight="bold">Taster (Kann)</text><text x="120.0" y="424.0" text-anchor="middle" fill="#444" font-size="12">Greifen</text>
+<line x1="120" y1="170" x2="120" y2="198" stroke="#555" stroke-width="2" marker-end="url(#a)"/>
+<line x1="25" y1="140" x2="15" y2="140" stroke="#555"/>
+<path d="M 30 140 L 15 140 L 15 320 L 28 320" fill="none" stroke="#555" stroke-width="2" marker-end="url(#a)"/>
+<path d="M 15 320 L 15 410 L 28 410" fill="none" stroke="#555" stroke-width="2" marker-end="url(#a)"/>
+<rect x="290" y="250" width="170" height="100" rx="10" fill="#e7f5ec" stroke="#1e7e45" stroke-width="2"/><text x="375.0" y="278.0" text-anchor="middle" font-weight="bold">Arduino Nano V3</text><text x="375.0" y="296.0" text-anchor="middle" fill="#444" font-size="12">liest alles mit 100 Hz</text><text x="375.0" y="314.0" text-anchor="middle" fill="#444" font-size="12">filtert nicht</text><text x="375.0" y="332.0" text-anchor="middle" fill="#444" font-size="12">(Rohdaten bleiben)</text>
+<line x1="210" y1="230" x2="288" y2="280" stroke="#555" stroke-width="2" marker-end="url(#a)"/>
+<line x1="210" y1="320" x2="288" y2="305" stroke="#555" stroke-width="2" marker-end="url(#a)"/>
+<line x1="210" y1="410" x2="288" y2="330" stroke="#555" stroke-width="2" marker-end="url(#a)"/>
+<line x1="460" y1="300" x2="548" y2="300" stroke="#555" stroke-width="2" marker-end="url(#a)"/><text x="505" y="290" fill="#555" font-size="12" text-anchor="middle">USB, seriell</text><text x="505" y="322" fill="#555" font-size="12" text-anchor="middle">100 Zeilen/s</text>
+<rect x="550" y="110" width="180" height="60" rx="10" fill="#fdf0dc" stroke="#b36b00" stroke-width="2"/><text x="640.0" y="136.0" text-anchor="middle" font-weight="bold">Maus (Plan B)</text><text x="640.0" y="154.0" text-anchor="middle" fill="#444" font-size="12">statt Controller</text>
+<line x1="640" y1="170" x2="640" y2="248" stroke="#555" stroke-width="2" marker-end="url(#a)"/>
+<rect x="550" y="250" width="180" height="100" rx="10" fill="#fdf0dc" stroke="#b36b00" stroke-width="2"/><text x="640.0" y="278.0" text-anchor="middle" font-weight="bold">Python Programm</text><text x="640.0" y="296.0" text-anchor="middle" fill="#444" font-size="12">Kalibrierung</text><text x="640.0" y="314.0" text-anchor="middle" fill="#444" font-size="12">Winkel → Spitze x, y, z</text><text x="640.0" y="332.0" text-anchor="middle" fill="#444" font-size="12">(6.6)</text>
+<rect x="550" y="400" width="180" height="70" rx="10" fill="#fdf0dc" stroke="#b36b00" stroke-width="2"/><text x="640.0" y="422.0" text-anchor="middle" font-weight="bold">Spiel</text><text x="640.0" y="440.0" text-anchor="middle" fill="#444" font-size="12">Draufsicht, Ziele,</text><text x="640.0" y="458.0" text-anchor="middle" fill="#444" font-size="12">Sperrzonen, Ghost</text>
+<line x1="640" y1="350" x2="640" y2="398" stroke="#555" stroke-width="2" marker-end="url(#a)"/>
+<rect x="820" y="250" width="180" height="70" rx="10" fill="#f1e8f7" stroke="#6c3483" stroke-width="2"/><text x="910.0" y="281.0" text-anchor="middle" font-weight="bold">CSV Aufzeichnung</text><text x="910.0" y="299.0" text-anchor="middle" fill="#444" font-size="12">pro Lauf eine Datei</text>
+<line x1="730" y1="285" x2="818" y2="285" stroke="#555" stroke-width="2" marker-end="url(#a)"/>
+<rect x="820" y="360" width="180" height="80" rx="10" fill="#f1e8f7" stroke="#6c3483" stroke-width="2"/><text x="910.0" y="387.0" text-anchor="middle" font-weight="bold">Metriken und Score</text><text x="910.0" y="405.0" text-anchor="middle" fill="#444" font-size="12">Zeit, Weglänge, SPARC,</text><text x="910.0" y="423.0" text-anchor="middle" fill="#444" font-size="12">DTW zum Ghost, Punkte</text>
+<line x1="910" y1="320" x2="910" y2="358" stroke="#555" stroke-width="2" marker-end="url(#a)"/>
+<rect x="820" y="470" width="180" height="70" rx="10" fill="#fbe9e7" stroke="#a93226" stroke-width="2"/><text x="910.0" y="492.0" text-anchor="middle" font-weight="bold">Feedback</text><text x="910.0" y="510.0" text-anchor="middle" fill="#444" font-size="12">Score, Fehlerkarte,</text><text x="910.0" y="528.0" text-anchor="middle" fill="#444" font-size="12">Replay, ein Tipp</text>
+<line x1="910" y1="440" x2="910" y2="468" stroke="#555" stroke-width="2" marker-end="url(#a)"/>
+<path d="M 820 505 L 640 505 L 640 472" fill="none" stroke="#a93226" stroke-width="2" stroke-dasharray="6 4" marker-end="url(#a)"/>
+<text x="730" y="522" fill="#a93226" font-size="12" text-anchor="middle">nächster Versuch</text>
+</svg>

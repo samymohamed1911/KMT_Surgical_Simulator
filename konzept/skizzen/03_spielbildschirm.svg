@@ -1,0 +1,40 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1080" height="640" viewBox="0 0 1080 640" font-family="DejaVu Sans, Arial, sans-serif" font-size="14">
+<rect width="1080" height="640" fill="#fff"/>
+<text x="30" y="36" font-size="20" font-weight="bold">Skizze 3: Spielbildschirm (Beispiel Level 3, Sperrzonen)</text>
+<text x="30" y="58" fill="#555" font-size="12">nach Produktbeschreibung 7.2 und 7.3, Draufsicht wie eine Kamera von oben</text>
+<rect x="30" y="80" width="720" height="520" rx="8" fill="#1f2a33" stroke="#111" stroke-width="2"/>
+<rect x="30" y="80" width="720" height="40" rx="8" fill="#2e3d49"/>
+<text x="50" y="106" fill="#fff">Zeit 00:23</text><text x="180" y="106" fill="#bbb">Referenz 00:20</text><text x="350" y="106" fill="#ffb3a7">Kollisionen 1</text><text x="500" y="106" fill="#fff">Punkte 32</text><text x="620" y="106" fill="#9be7b0">Ziel 3 / 5</text>
+<path d="M 60 300 C 200 250, 300 380, 450 330 S 680 260, 730 300" stroke="#c0392b" stroke-width="26" fill="none" opacity="0.85"/>
+<path d="M 300 590 C 320 480, 420 460, 470 380 S 560 200, 600 130" stroke="#f1c40f" stroke-width="6" fill="none"/>
+<circle cx="160" cy="190" r="22" fill="#27ae60" opacity="0.35"/><text x="160" y="195" text-anchor="middle" fill="#fff" font-size="12">✓</text>
+<circle cx="640" cy="200" r="22" fill="#27ae60" opacity="0.35"/><text x="640" y="205" text-anchor="middle" fill="#fff" font-size="12">✓</text>
+<circle cx="380" cy="440" r="22" fill="none" stroke="#2ecc71" stroke-width="4"/><circle cx="380" cy="440" r="5" fill="#2ecc71"/>
+<circle cx="620" cy="500" r="22" fill="#27ae60" stroke="#2ecc71" stroke-width="2" opacity="0.6"/>
+<circle cx="140" cy="520" r="22" fill="#27ae60" stroke="#2ecc71" stroke-width="2" opacity="0.6"/>
+<line x1="320" y1="360" x2="300" y2="330" stroke="#ecf0f1" stroke-width="4"/>
+<circle cx="320" cy="360" r="20" fill="none" stroke="#5dade2" stroke-width="2" stroke-dasharray="4 3"/>
+<circle cx="320" cy="360" r="7" fill="#ecf0f1"/>
+<line x1="350" y1="410" x2="335" y2="382" stroke="#ecf0f1" stroke-width="4" opacity="0.35"/><circle cx="350" cy="410" r="7" fill="#ecf0f1" opacity="0.35"/>
+<path d="M 160 190 C 220 230, 300 270, 350 410" stroke="#ecf0f1" stroke-width="1.5" stroke-dasharray="3 5" fill="none" opacity="0.35"/>
+<line x1="620" y1="106" x2="770" y2="150" stroke="#888" stroke-width="1"/><circle cx="620" cy="106" r="2.5" fill="#888"/>
+<text x="778" y="155">Leiste: Zeit, Referenzzeit,</text>
+<text x="778" y="172" fill="#555" font-size="12">Kollisionen, Punkte, Fortschritt</text>
+<line x1="160" y1="190" x2="770" y2="215" stroke="#888" stroke-width="1"/><circle cx="160" cy="190" r="2.5" fill="#888"/>
+<text x="778" y="220">erledigtes Ziel</text>
+<line x1="560" y1="220" x2="770" y2="280" stroke="#888" stroke-width="1"/><circle cx="560" cy="220" r="2.5" fill="#888"/>
+<text x="778" y="285">Nerv (gelb) = Sperrzone</text>
+<line x1="600" y1="283" x2="770" y2="345" stroke="#888" stroke-width="1"/><circle cx="600" cy="283" r="2.5" fill="#888"/>
+<text x="778" y="350">Gefäß (rot) = Sperrzone</text>
+<text x="778" y="367" fill="#555" font-size="12">Berührung: blinkt, −5 Punkte</text>
+<line x1="320" y1="360" x2="770" y2="410" stroke="#888" stroke-width="1"/><circle cx="320" cy="360" r="2.5" fill="#888"/>
+<text x="778" y="415">Instrumentenspitze mit Schaftstrich</text>
+<line x1="340" y1="360" x2="770" y2="470" stroke="#888" stroke-width="1"/><circle cx="340" cy="360" r="2.5" fill="#888"/>
+<text x="778" y="475">Tiefenring (Soll)</text>
+<text x="778" y="492" fill="#555" font-size="12">kleiner Ring = näher am Boden</text>
+<line x1="350" y1="410" x2="770" y2="525" stroke="#888" stroke-width="1"/><circle cx="350" cy="410" r="2.5" fill="#888"/>
+<text x="778" y="530">Ghost: Referenzlauf, halbtransparent</text>
+<line x1="380" y1="440" x2="770" y2="580" stroke="#888" stroke-width="1"/><circle cx="380" cy="440" r="2.5" fill="#888"/>
+<text x="778" y="585">aktives Ziel (grün)</text>
+<text x="778" y="602" fill="#555" font-size="12">zählt nur mit Spitze am Boden</text>
+<text x="30" y="625" fill="#555" font-size="12">Der Bildschirm zeigt nur dieses Bild, nicht die Box. Oben im Bild ist die Seite, die von der Nutzerin wegzeigt.</text></svg>
