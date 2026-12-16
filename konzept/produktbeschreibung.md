@@ -146,7 +146,7 @@ Das Minuszeichen bei x ist der Fulcrum Effekt: Die Hand geht nach rechts, die Sp
 
 Fällt der Tiefensensor aus, rechnet die Software mit festem d weiter. Das Spiel funktioniert dann weiter, nur ohne Skalierung.
 
-**Auflösung (Annahme, Herleitung):** Ein Poti mit etwa 270° Drehwinkel am 10 Bit Wandler des Nano ergibt ca. 0,26° pro Schritt. Das erfüllt A2 (≤ 0,5°). Dafür fehlen noch das Datenblatt des ATmega328P und ein Poti Datenblatt als Quelle.
+**Auflösung (Annahme, Herleitung):** Ein Poti mit etwa 270° Drehwinkel am 10 Bit Wandler des Nano ergibt ca. 0,26° pro Schritt. Das erfüllt A2 (≤ 0,5°). Quellen: 10 Bit Wandler des ATmega328P (Q25), Drehwinkel eines typischen B10K Potis 280° ±10° (Q26).
 
 ### 6.7 Kalibrierung
 
@@ -208,6 +208,8 @@ Die Maus bewegt die Spitze direkt, ohne Spiegelung. Optional lässt sich die Spi
 | 3 Sperrzonen | Ziele zwischen Gefäßen und Nerven | kritische Strukturen meiden | enge Durchgänge |
 | 4 Gefäß folgen | einem Pfad durch einen Korridor folgen, ohne die Wand zu berühren | ruhige, glatte Führung | schmaler Korridor, Kurven |
 | 5 Transfer | Objekte greifen und an Hindernissen vorbei ablegen, angelehnt an den Peg Transfer aus FLS (Q11) | Ablauf aus mehreren Schritten | Hindernisse; optional wechselnde Bildspiegelung (Q02) |
+
+**Begründung der Reihenfolge (Entwurf, Paket 1 prüft):** Motorisches Lernen läuft in drei Phasen ab (Q24). In der kognitiven Phase muss man erst verstehen, was zu tun ist: Level 1 erklärt nur die Spiegelung am Drehpunkt. In der assoziativen Phase wird die Bewegung durch Üben genauer und Fehler werden seltener: Level 2 bis 4 verlangen schrittweise mehr Genauigkeit. Nach dem Fitts Gesetz wird eine Zielbewegung schwerer, wenn das Ziel kleiner und weiter weg ist (Q22); genau so steigt Level 2 an. In der autonomen Phase läuft die Bewegung fast automatisch und der Kopf ist frei für den Ablauf: Level 5 kombiniert mehrere Schritte.
 
 Ohne Taster gilt ein Objekt als gegriffen, wenn die Spitze 0,5 s darauf verweilt (Annahme).
 
