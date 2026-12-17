@@ -1,10 +1,10 @@
 # Produktbeschreibung: Surgical Training Simulator
 
-Stand 16.12.2026, für das Statusinterview am 18.12.2026. Erstellt von Samy mit Claude, Entscheidungen vom Team am 15. und 16.12.2026 bestätigt (siehe `arbeitslog.md`).
+Stand 17.12.2026, für das Statusinterview am 18.12.2026. Erstellt von Samy mit Claude, Entscheidungen vom Team am 15. und 16.12.2026 bestätigt (siehe `arbeitslog.md`).
 
 So ist das Dokument zu lesen:
 
-* **Q01 bis Q26** verweisen auf `quellen/quellen.md`.
+* **Q01 bis Q29** verweisen auf `quellen/quellen.md`.
 * **Annahme** bedeutet: unsere eigene Festlegung oder Herleitung, kein Literaturwert.
 * **Einstufung** der Umsetzbarkeit: realistisch, mühsam oder sehr schwierig (Übersicht in Abschnitt 12).
 
@@ -250,7 +250,7 @@ Score    = 100 · Rohscore / Rohscore des Experten
 
 Ein Lauf auf Expertenniveau ergibt also etwa 100.
 
-**Grenzzeit und Abzüge (festgelegt von Paket 2 am 16.12.2026, Bestätigung im Team steht aus):**
+**Grenzzeit und Abzüge (festgelegt von Paket 2 am 16.12.2026, vom Team bestätigt, siehe O4 im Arbeitslog):**
 
 So erklärt: Für jede Sekunde, die man unter der Grenzzeit bleibt, gibt es einen Punkt. Jede Kollision kostet 5 Punkte, jede Sekunde in einer Sperrzone 2 Punkte.
 
@@ -302,7 +302,7 @@ Wir sammeln Belege für die Gültigkeit unserer Bewertung nach dem Rahmen von Me
 | Quelle der Evidenz | Unser Beleg |
 |---|---|
 | Inhalt | Level angelehnt an FLS (Q10, Q11) |
-| Antwortprozess (Qualitätssicherung) | technische Tests A1 bis A8, gleiche Anleitung für alle, Kalibrierprotokoll |
+| Antwortprozess (Qualitätssicherung) | technische Tests A1 bis A37 (`anforderungen.md`), gleiche Anleitung für alle, Kalibrierprotokoll |
 | Innere Struktur (Zuverlässigkeit) | Wiederholungsläufe derselben Person streuen wenig |
 | Zusammenhang mit anderen Variablen | Geübte (Referenz nach Training) erzielen höhere Scores als Anfänger; Vergleich Maus gegen Controller |
 | Konsequenzen | Score dient nur dem Training, nicht der Bewertung von Personen |

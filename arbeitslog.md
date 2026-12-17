@@ -27,6 +27,7 @@ Jede Sitzung bekommt eine Zeile, die neueste steht unten. Arbeit mit einer KI ve
 | 16.12.2026 | Mariam mit Claude | Quellennummern in Paket 1 an die Umnummerierung angepasst; Q01 und Q02 als PDF abgelegt (O2); Level Begründung in Produktbeschreibung 7.4 geprüft und überarbeitet (O4); KI Chats abgelegt (gekürzt um private Teile wie Login und VPN Einrichtung) | `quellen/pdfs/`, `konzept/produktbeschreibung.md`, `ki_chats/20261216_Claude_Opus5.5_Mariam_Paket1_Review.pdf` |
 | 16.12.2026 | Mariam mit Claude | Produktbeschreibung aus Sicht Paket 1 geprüft: Quellenbereich korrigiert, Aussage zu Trainingsboxen berichtigt, Fulcrum Effekt und Komplikationen belegt (Q01, Q02), Feedback und Grenzen ergänzt, 7.4 präzisiert | `konzept/produktbeschreibung.md` |
 | 16.12.2026 | Samy mit Claude | Anforderungen A1 bis A37 mit Wert, Testmethode, Begründung und Quelle formuliert, A1 bis A8 überarbeitet. Produktbeschreibung (6.5, 6.7, 7.3, 8.1, 12) und Beschriftungen in Skizze 1 und 3 angeglichen, Quellen Q27 bis Q29 und Termine im README ergänzt, KI Chats von Samy abgelegt | `konzept/anforderungen.md`, `konzept/produktbeschreibung.md`, `konzept/skizzen/`, `quellen/quellen.md`, `ki_chats/20261216_Claude_Opus5.5_Samy_Anforderungen.pdf` |
+| 17.12.2026 | Samy mit Claude | Vorbereitung auf das Statusinterview (Pitch, Kernzahlen, mögliche Fragen, Quiz). Doku angeglichen: Nummern der offenen Punkte in Anforderungen und Teileliste korrigiert, erledigten Hinweis zum PDF von Q01 entfernt, fehlendes PDF zu Q21 als O10 aufgenommen, Quellenbereich (Q01 bis Q29), Testbereich (A1 bis A37) und Status der Scorewerte in der Produktbeschreibung aktualisiert | `konzept/anforderungen.md`, `konzept/teileliste.md`, `konzept/produktbeschreibung.md`, `arbeitslog.md`, gleicher KI Chat wie am 14.12.2026 |
 
 ## Entscheidungen
 
@@ -61,6 +62,7 @@ Erledigte Punkte bleiben stehen und bekommen das Datum in „Erledigt am“.
 | O7 | 15.12.2026 | Kardangelenk in CAD entwerfen, mit den Kontakten aus dem Maschinenbau | Paket 3 | offen | |
 | O8 | 15.12.2026 | Expertendaten: Kontakt zur Uniklinik herstellen, Ethik und Einwilligung mit Knüppel klären | alle | entfällt: Idee verworfen, Referenz liefert ein geübtes Teammitglied (siehe Entscheidungen) | 16.12.2026 |
 | O9 | 16.12.2026 | Status der Entscheidungen vom 03.12.2026 bestätigen | Team | erledigt | 14.12.2026 |
+| O10 | 14.12.2026 | PDF zu Q21 (Salmoni 1984, Guidance Hypothese) beschaffen; Q01 und Q02 liegen seit 16.12.2026 vor | Paket 1 | offen | |
 
 ## Umnummerierung der Quellen am 14.12.2026
 

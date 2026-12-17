@@ -1,6 +1,6 @@
 # Teileliste Controller
 
-Stand 16.12.2026, Entwurf aus Abschnitt 6.3 der Produktbeschreibung. Preise sind Schätzungen. Maße und Lagergröße stehen erst fest, wenn das Kardangelenk im CAD entworfen ist (O8).
+Stand 16.12.2026, Entwurf aus Abschnitt 6.3 der Produktbeschreibung. Preise sind Schätzungen. Maße und Lagergröße stehen erst fest, wenn das Kardangelenk im CAD entworfen ist (O7).
 
 | Nr | Teil | Menge | Genaue Angabe | Woher | Preis ca. | Status |
 |---|---|---|---|---|---|---|
@@ -17,4 +17,4 @@ Stand 16.12.2026, Entwurf aus Abschnitt 6.3 der Produktbeschreibung. Preise sind
 
 Summe ca. 30 bis 55 €. Mit Holz, Druck und Kleinteilen aus der Uni bleiben wir unter dem Budget von 50 €.
 
-Wer bestellt und wann, legt das Team fest (O7).
+Wer bestellt und wann, legt das Team fest (O6).
